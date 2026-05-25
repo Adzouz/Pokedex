@@ -1,0 +1,51 @@
+[
+    {
+        "id": 1,
+        "name": {
+            "en": "Dragon Scale",
+            "fr": "Écaille Draco"
+        }
+    },
+    {
+        "id": 2,
+        "name": {
+            "en": "King's Rock",
+            "fr": "Roche Royale"
+        }
+    },
+    {
+        "id": 3,
+        "name": {
+            "en": "Metal Coat",
+            "fr": "Peau Métal"
+        }
+    },
+    {
+        "id": 4,
+        "name": {
+            "en": "Sun Stone",
+            "fr": "Pierre Soleil"
+        }
+    },
+    {
+        "id": 5,
+        "name": {
+            "en": "Up-Grade",
+            "fr": "Améliorator"
+        }
+    },
+    {
+        "id": 6,
+        "name": {
+            "en": "Sinnoh Stone",
+            "fr": "Pierre Sinnoh"
+        }
+    },
+    {
+        "id": 7,
+        "name": {
+            "en": "Unova Stone",
+            "fr": "Pierre Unys"
+        }
+    }
+]

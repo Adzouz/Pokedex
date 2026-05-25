@@ -1,0 +1,8802 @@
+[
+    {
+        "id": 1	,
+        "name": {
+            "fr": "Bulbizarre",
+            "en": "Bulbasaur"
+        },
+        "types": [4, 8],
+        "evolutions": [
+            {
+                "id": 2,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 2	,
+        "name": {
+            "fr": "Herbizarre",
+            "en": "Ivysaur"
+        },
+        "types": [4, 8],
+        "evolutions": [
+            {
+                "id": 3,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 3	,
+        "name": {
+            "fr": "Florizarre",
+            "en": "Venusaur"
+        },
+        "types": [4, 8],
+        "evolutions": []
+    },
+    {
+        "id": 4	,
+        "name": {
+            "fr": "Salamèche",
+            "en": "Charmander"
+        },
+        "types": [2],
+        "evolutions": [
+            {
+                "id": 5,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 5	,
+        "name": {
+            "fr": "Reptincel",
+            "en": "Charmeleon"
+        },
+        "types": [2],
+        "evolutions": [
+            {
+                "id": 6,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 6	,
+        "name": {
+            "fr": "Dracaufeu",
+            "en": "Charizard"
+        },
+        "types": [2, 10],
+        "evolutions": []
+    },
+    {
+        "id": 7	,
+        "name": {
+            "fr": "Carapuce",
+            "en": "Squirtle"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 8,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 8	,
+        "name": {
+            "fr": "Carabaffe",
+            "en": "Wartortle"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 9,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 9	,
+        "name": {
+            "fr": "Tortank",
+            "en": "Blastoise"
+        },
+        "types": [3],
+        "evolutions": []
+    },
+    {
+        "id": 10,
+        "name": {
+            "fr": "Chenipan",
+            "en": "Caterpie"
+        },
+        "types": [12],
+        "evolutions": [
+            {
+                "id": 11,
+                "conditions": {
+                    "candies": 12
+                }
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "name": {
+            "fr": "Chrysacier",
+            "en": "Metapod"
+        },
+        "types": [12],
+        "evolutions": [
+            {
+                "id": 12,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "name": {
+            "fr": "Papilusion",
+            "en": "Butterfree"
+        },
+        "types": [12, 10],
+        "evolutions": []
+    },
+    {
+        "id": 13,
+        "name": {
+            "fr": "Aspicot",
+            "en": "Weedle"
+        },
+        "types": [12, 8],
+        "evolutions": [
+            {
+                "id": 14,
+                "conditions": {
+                    "candies": 12
+                }
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "name": {
+            "fr": "Coconfort",
+            "en": "Kakuna"
+        },
+        "types": [12, 8],
+        "evolutions": [
+            {
+                "id": 15,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "name": {
+            "fr": "Dardargnan",
+            "en": "Beedrill"
+        },
+        "types": [12, 8],
+        "evolutions": []
+    },
+    {
+        "id": 16,
+        "name": {
+            "fr": "Roucool",
+            "en": "Pidgey"
+        },
+        "types": [1, 10],
+        "evolutions": [
+            {
+                "id": 17,
+                "conditions": {
+                    "candies": 12
+                }
+            }
+        ]
+    },
+    {
+        "id": 17,
+        "name": {
+            "fr": "Roucoups",
+            "en": "Pidgeotto"
+        },
+        "types": [1, 10],
+        "evolutions": [
+            {
+                "id": 18,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "name": {
+            "fr": "Roucarnage",
+            "en": "Pidgeot"
+        },
+        "types": [1, 10],
+        "evolutions": []
+    },
+    {
+        "id": 19,
+        "name": {
+            "fr": "Rattata",
+            "en": "Rattata"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 20,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "name": {
+            "fr": "Rattatac",
+            "en": "Raticate"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 21,
+        "name": {
+            "fr": "Piafabec",
+            "en": "Spearow"
+        },
+        "types": [1, 10],
+        "evolutions": [
+            {
+                "id": 22,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 22,
+        "name": {
+            "fr": "Rapasdepic",
+            "en": "Fearow"
+        },
+        "types": [1, 10],
+        "evolutions": []
+    },
+    {
+        "id": 23,
+        "name": {
+            "fr": "Abo",
+            "en": "Ekans"
+        },
+        "types": [8],
+        "evolutions": [
+            {
+                "id": 24,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 24,
+        "name": {
+            "fr": "Arbok",
+            "en": "Arbok"
+        },
+        "types": [8],
+        "evolutions": []
+    },
+    {
+        "id": 25,
+        "name": {
+            "fr": "Pikachu",
+            "en": "Pikachu"
+        },
+        "types": [5],
+        "evolutions": [
+            {
+                "id": 26,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 26,
+        "name": {
+            "fr": "Raichu",
+            "en": "Raichu"
+        },
+        "types": [5],
+        "evolutions": []
+    },
+    {
+        "id": 27,
+        "name": {
+            "fr": "Sabelette",
+            "en": "Sandshrew"
+        },
+        "types": [9],
+        "evolutions": [
+            {
+                "id": 28,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 28,
+        "name": {
+            "fr": "Sablaireau",
+            "en": "Sandslash"
+        },
+        "types": [9],
+        "evolutions": []
+    },
+    {
+        "id": 29,
+        "name": {
+            "fr": "Nidoran♀",
+            "en": "Nidoran♀"
+        },
+        "types": [8],
+        "evolutions": [
+            {
+                "id": 30,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 30,
+        "name": {
+            "fr": "Nidorina",
+            "en": "Nidorina"
+        },
+        "types": [8],
+        "evolutions": [
+            {
+                "id": 31,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 31,
+        "name": {
+            "fr": "Nidoqueen",
+            "en": "Nidoqueen"
+        },
+        "types": [8, 9],
+        "evolutions": []
+    },
+    {
+        "id": 32,
+        "name": {
+            "fr": "Nidoran♂",
+            "en": "Nidoran♂"
+        },
+        "types": [8],
+        "evolutions": [
+            {
+                "id": 33,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 33,
+        "name": {
+            "fr": "Nidorino",
+            "en": "Nidorino"
+        },
+        "types": [8],
+        "evolutions": [
+            {
+                "id": 34,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 34,
+        "name": {
+            "fr": "Nidoking",
+            "en": "Nidoking"
+        },
+        "types": [8, 9],
+        "evolutions": []
+    },
+    {
+        "id": 35,
+        "name": {
+            "fr": "Mélofée",
+            "en": "Clefairy"
+        },
+        "types": [18],
+        "evolutions": [
+            {
+                "id": 36,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 36,
+        "name": {
+            "fr": "Mélodelfe",
+            "en": "Clefable"
+        },
+        "types": [18],
+        "evolutions": []
+    },
+    {
+        "id": 37,
+        "name": {
+            "fr": "Goupix",
+            "en": "Vulpix"
+        },
+        "types": [2],
+        "evolutions": [
+            {
+                "id": 38,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 38,
+        "name": {
+            "fr": "Feunard",
+            "en": "Ninetales"
+        },
+        "types": [2],
+        "evolutions": []
+    },
+    {
+        "id": 39,
+        "name": {
+            "fr": "Rondoudou",
+            "en": "Jigglypuff"
+        },
+        "types": [1, 18],
+        "evolutions": [
+            {
+                "id": 40,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 40,
+        "name": {
+            "fr": "Grodoudou",
+            "en": "Wigglytuff"
+        },
+        "types": [1, 18],
+        "evolutions": []
+    },
+    {
+        "id": 41,
+        "name": {
+            "fr": "Nosferapti",
+            "en": "Zubat"
+        },
+        "types": [8, 10],
+        "evolutions": [
+            {
+                "id": 42,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 42,
+        "name": {
+            "fr": "Nosferalto",
+            "en": "Golbat"
+        },
+        "types": [8, 10],
+        "evolutions": [
+            {
+                "id": 169,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 43,
+        "name": {
+            "fr": "Mystherbe",
+            "en": "Oddish"
+        },
+        "types": [4, 8],
+        "evolutions": [
+            {
+                "id": 44,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 44,
+        "name": {
+            "fr": "Ortide",
+            "en": "Gloom"
+        },
+        "types": [4, 8],
+        "evolutions": [
+            {
+                "id": 45,
+                "conditions": {
+                    "candies": 100
+                }
+            },
+            {
+                "id": 182,
+                "conditions": {
+                    "candies": 100,
+                    "item": 4
+                }
+            }
+        ]
+    },
+    {
+        "id": 45,
+        "name": {
+            "fr": "Rafflesia",
+            "en": "Vileplume"
+        },
+        "types": [4, 8],
+        "evolutions": []
+    },
+    {
+        "id": 46,
+        "name": {
+            "fr": "Paras",
+            "en": "Paras"
+        },
+        "types": [12, 4],
+        "evolutions": [
+            {
+                "id": 47,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 47,
+        "name": {
+            "fr": "Parasect",
+            "en": "Parasect"
+        },
+        "types": [12, 4],
+        "evolutions": []
+    },
+    {
+        "id": 48,
+        "name": {
+            "fr": "Mimitoss",
+            "en": "Venonat"
+        },
+        "types": [12, 8],
+        "evolutions": [
+            {
+                "id": 49,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 49,
+        "name": {
+            "fr": "Aéromite",
+            "en": "Venomoth"
+        },
+        "types": [12, 8],
+        "evolutions": []
+    },
+    {
+        "id": 50,
+        "name": {
+            "fr": "Taupiqueur",
+            "en": "Diglett"
+        },
+        "types": [9],
+        "evolutions": [
+            {
+                "id": 51,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 51,
+        "name": {
+            "fr": "Triopikeur",
+            "en": "Dugtrio"
+        },
+        "types": [9],
+        "evolutions": []
+    },
+    {
+        "id": 52,
+        "name": {
+            "fr": "Miaouss",
+            "en": "Meowth"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 53,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 53,
+        "name": {
+            "fr": "Persian",
+            "en": "Persian"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 54,
+        "name": {
+            "fr": "Psykokwak",
+            "en": "Psyduck"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 55,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 55,
+        "name": {
+            "fr": "Akwakwak",
+            "en": "Golduck"
+        },
+        "types": [3],
+        "evolutions": []
+    },
+    {
+        "id": 56,
+        "name": {
+            "fr": "Férosinge",
+            "en": "Mankey"
+        },
+        "types": [7],
+        "evolutions": [
+            {
+                "id": 57,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 57,
+        "name": {
+            "fr": "Colossinge",
+            "en": "Primeape"
+        },
+        "types": [7],
+        "evolutions": []
+    },
+    {
+        "id": 58,
+        "name": {
+            "fr": "Caninos",
+            "en": "Growlithe"
+        },
+        "types": [2],
+        "evolutions": [
+            {
+                "id": 59,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 59,
+        "name": {
+            "fr": "Arcanin",
+            "en": "Arcanine"
+        },
+        "types": [2],
+        "evolutions": []
+    },
+    {
+        "id": 60,
+        "name": {
+            "fr": "Ptitard",
+            "en": "Poliwag"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 61,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 61,
+        "name": {
+            "fr": "Têtarte",
+            "en": "Poliwhirl"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 62,
+                "conditions": {
+                    "candies": 100
+                }
+            },
+            {
+                "id": 186,
+                "conditions": {
+                    "candies": 100,
+                    "item": 2
+                }
+            }
+        ]
+    },
+    {
+        "id": 62,
+        "name": {
+            "fr": "Tartard",
+            "en": "Poliwrath"
+        },
+        "types": [3, 7],
+        "evolutions": []
+    },
+    {
+        "id": 63,
+        "name": {
+            "fr": "Abra",
+            "en": "Abra"
+        },
+        "types": [11],
+        "evolutions": [
+            {
+                "id": 64,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 64,
+        "name": {
+            "fr": "Kadabra",
+            "en": "Kadabra"
+        },
+        "types": [11],
+        "evolutions": [
+            {
+                "id": 65,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 65,
+        "name": {
+            "fr": "Alakazam",
+            "en": "Alakazam"
+        },
+        "types": [11],
+        "evolutions": []
+    },
+    {
+        "id": 66,
+        "name": {
+            "fr": "Machoc",
+            "en": "Machop"
+        },
+        "types": [7],
+        "evolutions": [
+            {
+                "id": 67,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 67,
+        "name": {
+            "fr": "Machopeur",
+            "en": "Machoke"
+        },
+        "types": [7],
+        "evolutions": [
+            {
+                "id": 68,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 68,
+        "name": {
+            "fr": "Mackogneur",
+            "en": "Machamp"
+        },
+        "types": [7],
+        "evolutions": []
+    },
+    {
+        "id": 69,
+        "name": {
+            "fr": "Chétiflor",
+            "en": "Bellsprout"
+        },
+        "types": [4, 8],
+        "evolutions": [
+            {
+                "id": 70,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 70,
+        "name": {
+            "fr": "Boustiflor",
+            "en": "Weepinbell"
+        },
+        "types": [4, 8],
+        "evolutions": [
+            {
+                "id": 71,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 71,
+        "name": {
+            "fr": "Empiflor",
+            "en": "Victreebel"
+        },
+        "types": [4, 8],
+        "evolutions": []
+    },
+    {
+        "id": 72,
+        "name": {
+            "fr": "Tentacool",
+            "en": "Tentacool"
+        },
+        "types": [3, 8],
+        "evolutions": [
+            {
+                "id": 73,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 73,
+        "name": {
+            "fr": "Tentacruel",
+            "en": "Tentacruel"
+        },
+        "types": [3, 8],
+        "evolutions": []
+    },
+    {
+        "id": 74,
+        "name": {
+            "fr": "Racaillou",
+            "en": "Geodude"
+        },
+        "types": [13, 9],
+        "evolutions": [
+            {
+                "id": 75,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 75,
+        "name": {
+            "fr": "Gravalanch",
+            "en": "Graveler"
+        },
+        "types": [13, 9],
+        "evolutions": [
+            {
+                "id": 76,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 76,
+        "name": {
+            "fr": "Grolem",
+            "en": "Golem"
+        },
+        "types": [13, 9],
+        "evolutions": []
+    },
+    {
+        "id": 77,
+        "name": {
+            "fr": "Ponyta",
+            "en": "Ponyta"
+        },
+        "types": [2],
+        "evolutions": [
+            {
+                "id": 78,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 78,
+        "name": {
+            "fr": "Galopa",
+            "en": "Rapidash"
+        },
+        "types": [2],
+        "evolutions": []
+    },
+    {
+        "id": 79,
+        "name": {
+            "fr": "Ramoloss",
+            "en": "Slowpoke"
+        },
+        "types": [3, 11],
+        "evolutions": [
+            {
+                "id": 80,
+                "conditions": {
+                    "candies": 50
+                }
+            },
+            {
+                "id": 199,
+                "conditions": {
+                    "candies": 50,
+                    "item": 2
+                }
+            }
+        ]
+    },
+    {
+        "id": 80,
+        "name": {
+            "fr": "Flagadoss",
+            "en": "Slowbro"
+        },
+        "types": [3, 11],
+        "evolutions": []
+    },
+    {
+        "id": 81,
+        "name": {
+            "fr": "Magnéti",
+            "en": "Magnemite"
+        },
+        "types": [5, 17],
+        "evolutions": [
+            {
+                "id": 82,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 82,
+        "name": {
+            "fr": "Magnéton",
+            "en": "Magneton"
+        },
+        "types": [5, 17],
+        "evolutions": [
+            {
+                "id": 462,
+                "conditions": {
+                    "candies": 100,
+                    "lure": 2
+                }
+            }
+        ]
+    },
+    {
+        "id": 83,
+        "name": {
+            "fr": "Canarticho",
+            "en": "Farfetch'd"
+        },
+        "types": [1, 10],
+        "evolutions": []
+    },
+    {
+        "id": 84,
+        "name": {
+            "fr": "Doduo",
+            "en": "Doduo"
+        },
+        "types": [1, 10],
+        "evolutions": [
+            {
+                "id": 85,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 85,
+        "name": {
+            "fr": "Dodrio",
+            "en": "Dodrio"
+        },
+        "types": [1, 10],
+        "evolutions": []
+    },
+    {
+        "id": 86,
+        "name": {
+            "fr": "Otaria",
+            "en": "Seel"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 87,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 87,
+        "name": {
+            "fr": "Lamantine",
+            "en": "Dewgong"
+        },
+        "types": [3, 6],
+        "evolutions": []
+    },
+    {
+        "id": 88,
+        "name": {
+            "fr": "Tadmorv",
+            "en": "Grimer"
+        },
+        "types": [8],
+        "evolutions": [
+            {
+                "id": 89,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 89,
+        "name": {
+            "fr": "Grotadmorv",
+            "en": "Muk"
+        },
+        "types": [8],
+        "evolutions": []
+    },
+    {
+        "id": 90,
+        "name": {
+            "fr": "Kokiyas",
+            "en": "Shellder"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 91,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 91,
+        "name": {
+            "fr": "Crustabri",
+            "en": "Cloyster"
+        },
+        "types": [3, 6],
+        "evolutions": []
+    },
+    {
+        "id": 92,
+        "name": {
+            "fr": "Fantominus",
+            "en": "Gastly"
+        },
+        "types": [14, 8],
+        "evolutions": [
+            {
+                "id": 93,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 93,
+        "name": {
+            "fr": "Spectrum",
+            "en": "Haunter"
+        },
+        "types": [14, 8],
+        "evolutions": [
+            {
+                "id": 94,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 94,
+        "name": {
+            "fr": "Ectoplasma",
+            "en": "Gengar"
+        },
+        "types": [14, 8],
+        "evolutions": []
+    },
+    {
+        "id": 95,
+        "name": {
+            "fr": "Onix",
+            "en": "Onix"
+        },
+        "types": [13, 9],
+        "evolutions": [
+            {
+                "id": 208,
+                "conditions": {
+                    "candies": 50,
+                    "item": 3
+                }
+            }
+        ]
+    },
+    {
+        "id": 96,
+        "name": {
+            "fr": "Soporifik",
+            "en": "Drowzee"
+        },
+        "types": [11],
+        "evolutions": [
+            {
+                "id": 97,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 97,
+        "name": {
+            "fr": "Hypnomade",
+            "en": "Hypno"
+        },
+        "types": [11],
+        "evolutions": []
+    },
+    {
+        "id": 98,
+        "name": {
+            "fr": "Krabby",
+            "en": "Krabby"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 99,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 99,
+        "name": {
+            "fr": "Krabboss",
+            "en": "Kingler"
+        },
+        "types": [3],
+        "evolutions": []
+    },
+    {
+        "id": 100,
+        "name": {
+            "fr": "Voltorbe",
+            "en": "Voltorb"
+        },
+        "types": [5],
+        "evolutions": [
+            {
+                "id": 101,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 101,
+        "name": {
+            "fr": "Électrode",
+            "en": "Electrode"
+        },
+        "types": [5],
+        "evolutions": []
+    },
+    {
+        "id": 102,
+        "name": {
+            "fr": "Noeunoeuf",
+            "en": "Exeggcute"
+        },
+        "types": [4, 11],
+        "evolutions": [
+            {
+                "id": 103,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 103,
+        "name": {
+            "fr": "Noadkoko",
+            "en": "Exeggutor"
+        },
+        "types": [4, 11],
+        "evolutions": []
+    },
+    {
+        "id": 104,
+        "name": {
+            "fr": "Osselait",
+            "en": "Cubone"
+        },
+        "types": [9],
+        "evolutions": [
+            {
+                "id": 105,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 105,
+        "name": {
+            "fr": "Ossatueur",
+            "en": "Marowak"
+        },
+        "types": [9],
+        "evolutions": []
+    },
+    {
+        "id": 106,
+        "name": {
+            "fr": "Kicklee",
+            "en": "Hitmonlee"
+        },
+        "types": [7],
+        "evolutions": []
+    },
+    {
+        "id": 107,
+        "name": {
+            "fr": "Tygnon",
+            "en": "Hitmonchan"
+        },
+        "types": [7],
+        "evolutions": []
+    },
+    {
+        "id": 108,
+        "name": {
+            "fr": "Excelangue",
+            "en": "Lickitung"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 463,
+                "conditions": {
+                    "candies": 100,
+                    "item": 6
+                }
+            }
+        ]
+    },
+    {
+        "id": 109,
+        "name": {
+            "fr": "Smogo",
+            "en": "Koffing"
+        },
+        "types": [8],
+        "evolutions": [
+            {
+                "id": 110,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 110,
+        "name": {
+            "fr": "Smogogo",
+            "en": "Weezing"
+        },
+        "types": [8],
+        "evolutions": []
+    },
+    {
+        "id": 111,
+        "name": {
+            "fr": "Rhinocorne",
+            "en": "Rhyhorn"
+        },
+        "types": [9, 13],
+        "evolutions": [
+            {
+                "id": 112,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 112,
+        "name": {
+            "fr": "Rhinoféros",
+            "en": "Rhydon"
+        },
+        "types": [9, 13],
+        "evolutions": [
+            {
+                "id": 464,
+                "conditions": {
+                    "candies": 100,
+                    "item": 6
+                }
+            }
+        ]
+    },
+    {
+        "id": 113,
+        "name": {
+            "fr": "Leveinard",
+            "en": "Chansey"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 242,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 114,
+        "name": {
+            "fr": "Saquedeneu",
+            "en": "Tangela"
+        },
+        "types": [4],
+        "evolutions": [
+            {
+                "id": 465,
+                "conditions": {
+                    "candies": 100,
+                    "item": 6
+                }
+            }
+        ]
+    },
+    {
+        "id": 115,
+        "name": {
+            "fr": "Kangourex",
+            "en": "Kangaskhan"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 116,
+        "name": {
+            "fr": "Hypotrempe",
+            "en": "Horsea"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 117,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 117,
+        "name": {
+            "fr": "Hypocéan",
+            "en": "Seadra"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 230,
+                "conditions": {
+                    "candies": 100,
+                    "item": 1
+                }
+            }
+        ]
+    },
+    {
+        "id": 118,
+        "name": {
+            "fr": "Poissirène",
+            "en": "Goldeen"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 119,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 119,
+        "name": {
+            "fr": "Poissoroy",
+            "en": "Seaking"
+        },
+        "types": [3],
+        "evolutions": []
+    },
+    {
+        "id": 120,
+        "name": {
+            "fr": "Stari",
+            "en": "Staryu"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 121,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 121,
+        "name": {
+            "fr": "Staross",
+            "en": "Starmie"
+        },
+        "types": [3, 11],
+        "evolutions": []
+    },
+    {
+        "id": 122,
+        "name": {
+            "fr": "M. Mime",
+            "en": "M. Mime"
+        },
+        "types": [11, 18],
+        "evolutions": []
+    },
+    {
+        "id": 123,
+        "name": {
+            "fr": "Insécateur",
+            "en": "Scyther"
+        },
+        "types": [12, 10],
+        "evolutions": [
+            {
+                "id": 212,
+                "conditions": {
+                    "candies": 50,
+                    "item": 3
+                }
+            }
+        ]
+    },
+    {
+        "id": 124,
+        "name": {
+            "fr": "Lippoutou",
+            "en": "Jynx"
+        },
+        "types": [6, 11],
+        "evolutions": []
+    },
+    {
+        "id": 125,
+        "name": {
+            "fr": "Élektek",
+            "en": "Electabuzz"
+        },
+        "types": [5],
+        "evolutions": [
+            {
+                "id": 466,
+                "conditions": {
+                    "candies": 100,
+                    "item": 6
+                }
+            }
+        ]
+    },
+    {
+        "id": 126,
+        "name": {
+            "fr": "Magmar",
+            "en": "Magmar"
+        },
+        "types": [2],
+        "evolutions": [
+            {
+                "id": 467,
+                "conditions": {
+                    "candies": 100,
+                    "item": 6
+                }
+            }
+        ]
+    },
+    {
+        "id": 127,
+        "name": {
+            "fr": "Scarabrute",
+            "en": "Pinsir"
+        },
+        "types": [12],
+        "evolutions": []
+    },
+    {
+        "id": 128,
+        "name": {
+            "fr": "Tauros",
+            "en": "Tauros"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 129,
+        "name": {
+            "fr": "Magicarpe",
+            "en": "Magikarp"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 130,
+                "conditions": {
+                    "candies": 400
+                }
+            }
+        ]
+    },
+    {
+        "id": 130,
+        "name": {
+            "fr": "Léviator",
+            "en": "Gyarados"
+        },
+        "types": [3, 10],
+        "evolutions": []
+    },
+    {
+        "id": 131,
+        "name": {
+            "fr": "Lokhlass",
+            "en": "Lapras"
+        },
+        "types": [3, 6],
+        "evolutions": []
+    },
+    {
+        "id": 132,
+        "name": {
+            "fr": "Métamorph",
+            "en": "Ditto"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 133,
+        "name": {
+            "fr": "Évoli",
+            "en": "Eevee"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 134,
+                "conditions": {
+                    "candies": 25
+                }
+            },
+            {
+                "id": 135,
+                "conditions": {
+                    "candies": 25
+                }
+            },
+            {
+                "id": 136,
+                "conditions": {
+                    "candies": 25
+                }
+            },
+            {
+                "id": 196,
+                "conditions": {
+                    "candies": 25
+                }
+            },
+            {
+                "id": 197,
+                "conditions": {
+                    "candies": 25
+                }
+            },
+            {
+                "id": 470,
+                "conditions": {
+                    "candies": 25,
+                    "lure": 3
+                }
+            },
+            {
+                "id": 471,
+                "conditions": {
+                    "candies": 25,
+                    "lure": 1
+                }
+            },
+            {
+                "id": 700,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 134,
+        "name": {
+            "fr": "Aquali",
+            "en": "Vaporeon"
+        },
+        "types": [3],
+        "evolutions": []
+    },
+    {
+        "id": 135,
+        "name": {
+            "fr": "Voltali",
+            "en": "Jolteon"
+        },
+        "types": [5],
+        "evolutions": []
+    },
+    {
+        "id": 136,
+        "name": {
+            "fr": "Pyroli",
+            "en": "Flareon"
+        },
+        "types": [2],
+        "evolutions": []
+    },
+    {
+        "id": 137,
+        "name": {
+            "fr": "Porygon",
+            "en": "Porygon"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 233,
+                "conditions": {
+                    "candies": 25,
+                    "item": 5
+                }
+            }
+        ]
+    },
+    {
+        "id": 138,
+        "name": {
+            "fr": "Amonita",
+            "en": "Omanyte"
+        },
+        "types": [13, 3],
+        "evolutions": [
+            {
+                "id": 139,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 139,
+        "name": {
+            "fr": "Amonistar",
+            "en": "Omastar"
+        },
+        "types": [13, 3],
+        "evolutions": []
+    },
+    {
+        "id": 140,
+        "name": {
+            "fr": "Kabuto",
+            "en": "Kabuto"
+        },
+        "types": [13, 3],
+        "evolutions": [
+            {
+                "id": 141,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 141,
+        "name": {
+            "fr": "Kabutops",
+            "en": "Kabutops"
+        },
+        "types": [13, 3],
+        "evolutions": []
+    },
+    {
+        "id": 142,
+        "name": {
+            "fr": "Ptéra",
+            "en": "Aerodactyl"
+        },
+        "types": [13, 10],
+        "evolutions": []
+    },
+    {
+        "id": 143,
+        "name": {
+            "fr": "Ronflex",
+            "en": "Snorlax"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 144,
+        "name": {
+            "fr": "Artikodin",
+            "en": "Articuno"
+        },
+        "types": [6, 10],
+        "evolutions": []
+    },
+    {
+        "id": 145,
+        "name": {
+            "fr": "Électhor",
+            "en": "Zapdos"
+        },
+        "types": [5, 10],
+        "evolutions": []
+    },
+    {
+        "id": 146,
+        "name": {
+            "fr": "Sulfura",
+            "en": "Moltres"
+        },
+        "types": [2, 10],
+        "evolutions": []
+    },
+    {
+        "id": 147,
+        "name": {
+            "fr": "Minidraco",
+            "en": "Dratini"
+        },
+        "types": [15],
+        "evolutions": [
+            {
+                "id": 148,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 148,
+        "name": {
+            "fr": "Draco",
+            "en": "Dragonair"
+        },
+        "types": [15],
+        "evolutions": [
+            {
+                "id": 149,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 149,
+        "name": {
+            "fr": "Dracolosse",
+            "en": "Dragonite"
+        },
+        "types": [15, 10],
+        "evolutions": []
+    },
+    {
+        "id": 150,
+        "name": {
+            "fr": "Mewtwo",
+            "en": "Mewtwo"
+        },
+        "types": [11],
+        "evolutions": []
+    },
+    {
+        "id": 151,
+        "name": {
+            "fr": "Mew",
+            "en": "Mew"
+        },
+        "types": [11],
+        "evolutions": []
+    },
+    {
+        "id": 152,
+        "name": {
+            "fr": "Germignon",
+            "en": "Chikorita"
+        },
+        "types": [4],
+        "evolutions": [
+            {
+                "id": 153,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 153,
+        "name": {
+            "fr": "Macronium",
+            "en": "Bayleef"
+        },
+        "types": [4],
+        "evolutions": [
+            {
+                "id": 154,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 154,
+        "name": {
+            "fr": "Méganium",
+            "en": "Meganium"
+        },
+        "types": [4],
+        "evolutions": []
+    },
+    {
+        "id": 155,
+        "name": {
+            "fr": "Héricendre",
+            "en": "Cyndaquil"
+        },
+        "types": [2],
+        "evolutions": [
+            {
+                "id": 156,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 156,
+        "name": {
+            "fr": "Feurisson",
+            "en": "Quilava"
+        },
+        "types": [2],
+        "evolutions": [
+            {
+                "id": 157,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 157,
+        "name": {
+            "fr": "Typhlosion",
+            "en": "Typhlosion"
+        },
+        "types": [2],
+        "evolutions": []
+    },
+    {
+        "id": 158,
+        "name": {
+            "fr": "Kaiminus",
+            "en": "Totodile"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 159,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 159,
+        "name": {
+            "fr": "Crocrodil",
+            "en": "Croconaw"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 160,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 160,
+        "name": {
+            "fr": "Aligatueur",
+            "en": "Feraligatr"
+        },
+        "types": [3],
+        "evolutions": []
+    },
+    {
+        "id": 161,
+        "name": {
+            "fr": "Fouinette",
+            "en": "Sentret"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 162,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 162,
+        "name": {
+            "fr": "Fouinar",
+            "en": "Furret"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 163,
+        "name": {
+            "fr": "Hoothoot",
+            "en": "Hoothoot"
+        },
+        "types": [1, 10],
+        "evolutions": [
+            {
+                "id": 164,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 164,
+        "name": {
+            "fr": "Noarfang",
+            "en": "Noctowl"
+        },
+        "types": [1, 10],
+        "evolutions": []
+    },
+    {
+        "id": 165,
+        "name": {
+            "fr": "Coxy",
+            "en": "Ledyba"
+        },
+        "types": [12, 10],
+        "evolutions": [
+            {
+                "id": 166,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 166,
+        "name": {
+            "fr": "Coxyclaque",
+            "en": "Ledian"
+        },
+        "types": [12, 10],
+        "evolutions": []
+    },
+    {
+        "id": 167,
+        "name": {
+            "fr": "Mimigal",
+            "en": "Spinarak"
+        },
+        "types": [12, 8],
+        "evolutions": [
+            {
+                "id": 168,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 168,
+        "name": {
+            "fr": "Migalos",
+            "en": "Ariados"
+        },
+        "types": [12, 8],
+        "evolutions": []
+    },
+    {
+        "id": 169,
+        "name": {
+            "fr": "Nostenfer",
+            "en": "Crobat"
+        },
+        "types": [8, 10],
+        "evolutions": []
+    },
+    {
+        "id": 170,
+        "name": {
+            "fr": "Loupio",
+            "en": "Chinchou"
+        },
+        "types": [3, 5],
+        "evolutions": [
+            {
+                "id": 171,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 171,
+        "name": {
+            "fr": "Lanturn",
+            "en": "Lanturn"
+        },
+        "types": [3, 5],
+        "evolutions": []
+    },
+    {
+        "id": 172,
+        "name": {
+            "fr": "Pichu",
+            "en": "Pichu"
+        },
+        "types": [5],
+        "evolutions": [
+            {
+                "id": 25,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 173,
+        "name": {
+            "fr": "Mélo",
+            "en": "Cleffa"
+        },
+        "types": [18],
+        "evolutions": [
+            {
+                "id": 35,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 174,
+        "name": {
+            "fr": "Toudoudou",
+            "en": "Igglybuff"
+        },
+        "types": [1, 18],
+        "evolutions": []
+    },
+    {
+        "id": 175,
+        "name": {
+            "fr": "Togepi",
+            "en": "Togepi"
+        },
+        "types": [18],
+        "evolutions": [
+            {
+                "id": 176,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 176,
+        "name": {
+            "fr": "Togetic",
+            "en": "Togetic"
+        },
+        "types": [18, 10],
+        "evolutions": [
+            {
+                "id": 468,
+                "conditions": {
+                    "candies": 100,
+                    "item": 6
+                }
+            }
+        ]
+    },
+    {
+        "id": 177,
+        "name": {
+            "fr": "Natu",
+            "en": "Natu"
+        },
+        "types": [11, 10],
+        "evolutions": [
+            {
+                "id": 178,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 178,
+        "name": {
+            "fr": "Xatu",
+            "en": "Xatu"
+        },
+        "types": [11, 10],
+        "evolutions": []
+    },
+    {
+        "id": 179,
+        "name": {
+            "fr": "Wattouat",
+            "en": "Mareep"
+        },
+        "types": [5],
+        "evolutions": [
+            {
+                "id": 180,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 180,
+        "name": {
+            "fr": "Lainergie",
+            "en": "Flaaffy"
+        },
+        "types": [5],
+        "evolutions": [
+            {
+                "id": 181,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 181,
+        "name": {
+            "fr": "Pharamp",
+            "en": "Ampharos"
+        },
+        "types": [5],
+        "evolutions": []
+    },
+    {
+        "id": 182,
+        "name": {
+            "fr": "Joliflor",
+            "en": "Bellossom"
+        },
+        "types": [4],
+        "evolutions": []
+    },
+    {
+        "id": 183,
+        "name": {
+            "fr": "Marill",
+            "en": "Marill"
+        },
+        "types": [3, 18],
+        "evolutions": [
+            {
+                "id": 184,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 184,
+        "name": {
+            "fr": "Azumarill",
+            "en": "Azumarill"
+        },
+        "types": [3, 18],
+        "evolutions": []
+    },
+    {
+        "id": 185,
+        "name": {
+            "fr": "Simularbre",
+            "en": "Sudowoodo"
+        },
+        "types": [13],
+        "evolutions": []
+    },
+    {
+        "id": 186,
+        "name": {
+            "fr": "Tarpaud",
+            "en": "Politoed"
+        },
+        "types": [3],
+        "evolutions": []
+    },
+    {
+        "id": 187,
+        "name": {
+            "fr": "Granivol",
+            "en": "Hoppip"
+        },
+        "types": [4, 10],
+        "evolutions": [
+            {
+                "id": 188,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 188,
+        "name": {
+            "fr": "Floravol",
+            "en": "Skiploom"
+        },
+        "types": [4, 10],
+        "evolutions": [
+            {
+                "id": 189,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 189,
+        "name": {
+            "fr": "Cotovol",
+            "en": "Jumpluff"
+        },
+        "types": [4, 10],
+        "evolutions": []
+    },
+    {
+        "id": 190,
+        "name": {
+            "fr": "Capumain",
+            "en": "Aipom"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 424,
+                "conditions": {
+                    "candies": 100,
+                    "item": 6
+                }
+            }
+        ]
+    },
+    {
+        "id": 191,
+        "name": {
+            "fr": "Tournegrin",
+            "en": "Sunkern"
+        },
+        "types": [4],
+        "evolutions": [
+            {
+                "id": 192,
+                "conditions": {
+                    "candies": 50,
+                    "item": 4
+                }
+            }
+        ]
+    },
+    {
+        "id": 192,
+        "name": {
+            "fr": "Héliatronc",
+            "en": "Sunflora"
+        },
+        "types": [4],
+        "evolutions": []
+    },
+    {
+        "id": 193,
+        "name": {
+            "fr": "Yanma",
+            "en": "Yanma"
+        },
+        "types": [12, 10],
+        "evolutions": [
+            {
+                "id": 469,
+                "conditions": {
+                    "candies": 100,
+                    "item": 6
+                }
+            }
+        ]
+    },
+    {
+        "id": 194,
+        "name": {
+            "fr": "Axoloto",
+            "en": "Wooper"
+        },
+        "types": [3, 9],
+        "evolutions": [
+            {
+                "id": 195,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 195,
+        "name": {
+            "fr": "Maraiste",
+            "en": "Quagsire"
+        },
+        "types": [3, 9],
+        "evolutions": []
+    },
+    {
+        "id": 196,
+        "name": {
+            "fr": "Mentali",
+            "en": "Espeon"
+        },
+        "types": [11],
+        "evolutions": []
+    },
+    {
+        "id": 197,
+        "name": {
+            "fr": "Noctali",
+            "en": "Umbreon"
+        },
+        "types": [16],
+        "evolutions": []
+    },
+    {
+        "id": 198,
+        "name": {
+            "fr": "Cornèbre",
+            "en": "Murkrow"
+        },
+        "types": [16, 10],
+        "evolutions": [
+            {
+                "id": 430,
+                "conditions": {
+                    "candies": 100,
+                    "item": 6
+                }
+            }
+        ]
+    },
+    {
+        "id": 199,
+        "name": {
+            "fr": "Roigada",
+            "en": "Slowking"
+        },
+        "types": [3, 11],
+        "evolutions": []
+    },
+    {
+        "id": 200,
+        "name": {
+            "fr": "Feuforêve",
+            "en": "Misdreavus"
+        },
+        "types": [14],
+        "evolutions": [
+            {
+                "id": 429,
+                "conditions": {
+                    "candies": 100,
+                    "item": 6
+                }
+            }
+        ]
+    },
+    {
+        "id": 201,
+        "name": {
+            "fr": "Zarbi",
+            "en": "Unown"
+        },
+        "types": [11],
+        "evolutions": []
+    },
+    {
+        "id": 202,
+        "name": {
+            "fr": "Qulbutoké",
+            "en": "Wobbuffet"
+        },
+        "types": [11],
+        "evolutions": []
+    },
+    {
+        "id": 203,
+        "name": {
+            "fr": "Girafarig",
+            "en": "Girafarig"
+        },
+        "types": [1, 11],
+        "evolutions": []
+    },
+    {
+        "id": 204,
+        "name": {
+            "fr": "Pomdepik",
+            "en": "Pineco"
+        },
+        "types": [12],
+        "evolutions": [
+            {
+                "id": 205,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 205,
+        "name": {
+            "fr": "Foretress",
+            "en": "Forretress"
+        },
+        "types": [12, 17],
+        "evolutions": []
+    },
+    {
+        "id": 206,
+        "name": {
+            "fr": "Insolourdo",
+            "en": "Dunsparce"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 207,
+        "name": {
+            "fr": "Scorplane",
+            "en": "Gligar"
+        },
+        "types": [9, 10],
+        "evolutions": [
+            {
+                "id": 472,
+                "conditions": {
+                    "candies": 100,
+                    "item": 6
+                }
+            }
+        ]
+    },
+    {
+        "id": 208,
+        "name": {
+            "fr": "Steelix",
+            "en": "Steelix"
+        },
+        "types": [17, 9],
+        "evolutions": []
+    },
+    {
+        "id": 209,
+        "name": {
+            "fr": "Snubbull",
+            "en": "Snubbull"
+        },
+        "types": [18],
+        "evolutions": [
+            {
+                "id": 210,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 210,
+        "name": {
+            "fr": "Granbull",
+            "en": "Granbull"
+        },
+        "types": [18],
+        "evolutions": []
+    },
+    {
+        "id": 211,
+        "name": {
+            "fr": "Qwilfish",
+            "en": "Qwilfish"
+        },
+        "types": [3, 8],
+        "evolutions": []
+    },
+    {
+        "id": 212,
+        "name": {
+            "fr": "Cizayox",
+            "en": "Scizor"
+        },
+        "types": [12, 17],
+        "evolutions": []
+    },
+    {
+        "id": 213,
+        "name": {
+            "fr": "Caratroc",
+            "en": "Shuckle"
+        },
+        "types": [12, 13],
+        "evolutions": []
+    },
+    {
+        "id": 214,
+        "name": {
+            "fr": "Scarhino",
+            "en": "Heracross"
+        },
+        "types": [12, 7],
+        "evolutions": []
+    },
+    {
+        "id": 215,
+        "name": {
+            "fr": "Farfuret",
+            "en": "Sneasel"
+        },
+        "types": [16, 6],
+        "evolutions": [
+            {
+                "id": 461,
+                "conditions": {
+                    "candies": 100,
+                    "item": 6
+                }
+            }
+        ]
+    },
+    {
+        "id": 216,
+        "name": {
+            "fr": "Teddiursa",
+            "en": "Teddiursa"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 217,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 217,
+        "name": {
+            "fr": "Ursaring",
+            "en": "Ursaring"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 218,
+        "name": {
+            "fr": "Limagma",
+            "en": "Slugma"
+        },
+        "types": [2],
+        "evolutions": [
+            {
+                "id": 219,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 219,
+        "name": {
+            "fr": "Volcaropod",
+            "en": "Magcargo"
+        },
+        "types": [2, 13],
+        "evolutions": []
+    },
+    {
+        "id": 220,
+        "name": {
+            "fr": "Marcacrin",
+            "en": "Swinub"
+        },
+        "types": [6, 9],
+        "evolutions": [
+            {
+                "id": 221,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 221,
+        "name": {
+            "fr": "Cochignon",
+            "en": "Piloswine"
+        },
+        "types": [6, 9],
+        "evolutions": [
+            {
+                "id": 473,
+                "conditions": {
+                    "candies": 100,
+                    "item": 6
+                }
+            }
+        ]
+    },
+    {
+        "id": 222,
+        "name": {
+            "fr": "Corayon",
+            "en": "Corsola"
+        },
+        "types": [3, 13],
+        "evolutions": []
+    },
+    {
+        "id": 223,
+        "name": {
+            "fr": "Rémoraid",
+            "en": "Remoraid"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 224,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 224,
+        "name": {
+            "fr": "Octillery",
+            "en": "Octillery"
+        },
+        "types": [3],
+        "evolutions": []
+    },
+    {
+        "id": 225,
+        "name": {
+            "fr": "Cadoizo",
+            "en": "Delibird"
+        },
+        "types": [6, 10],
+        "evolutions": []
+    },
+    {
+        "id": 226,
+        "name": {
+            "fr": "Démanta",
+            "en": "Mantine"
+        },
+        "types": [3, 10],
+        "evolutions": []
+    },
+    {
+        "id": 227,
+        "name": {
+            "fr": "Airmure",
+            "en": "Skarmory"
+        },
+        "types": [17, 10],
+        "evolutions": []
+    },
+    {
+        "id": 228,
+        "name": {
+            "fr": "Malosse",
+            "en": "Houndour"
+        },
+        "types": [16, 2],
+        "evolutions": [
+            {
+                "id": 229,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 229,
+        "name": {
+            "fr": "Démolosse",
+            "en": "Houndoom"
+        },
+        "types": [16, 2],
+        "evolutions": []
+    },
+    {
+        "id": 230,
+        "name": {
+            "fr": "Hyporoi",
+            "en": "Kingdra"
+        },
+        "types": [3, 15],
+        "evolutions": []
+    },
+    {
+        "id": 231,
+        "name": {
+            "fr": "Phanpy",
+            "en": "Phanpy"
+        },
+        "types": [9],
+        "evolutions": [
+            {
+                "id": 232,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 232,
+        "name": {
+            "fr": "Donphan",
+            "en": "Donphan"
+        },
+        "types": [9],
+        "evolutions": []
+    },
+    {
+        "id": 233,
+        "name": {
+            "fr": "Porygon2",
+            "en": "Porygon2"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 474,
+                "conditions": {
+                    "candies": 100,
+                    "item": 6
+                }
+            }
+        ]
+    },
+    {
+        "id": 234,
+        "name": {
+            "fr": "Cerfrousse",
+            "en": "Stantler"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 235,
+        "name": {
+            "fr": "Queulorior",
+            "en": "Smeargle"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 236,
+        "name": {
+            "fr": "Debugant",
+            "en": "Tyrogue"
+        },
+        "types": [7],
+        "evolutions": [
+            {
+                "id": 106,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 237,
+        "name": {
+            "fr": "Kapoera",
+            "en": "Hitmontop"
+        },
+        "types": [7],
+        "evolutions": []
+    },
+    {
+        "id": 238,
+        "name": {
+            "fr": "Lippouti",
+            "en": "Smoochum"
+        },
+        "types": [6, 11],
+        "evolutions": [
+            {
+                "id": 124,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 239,
+        "name": {
+            "fr": "Élekid",
+            "en": "Elekid"
+        },
+        "types": [5],
+        "evolutions": [
+            {
+                "id": 125,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 240,
+        "name": {
+            "fr": "Magby",
+            "en": "Magby"
+        },
+        "types": [2],
+        "evolutions": [
+            {
+                "id": 126,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 241,
+        "name": {
+            "fr": "Écrémeuh",
+            "en": "Miltank"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 242,
+        "name": {
+            "fr": "Leuphorie",
+            "en": "Blissey"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 243,
+        "name": {
+            "fr": "Raikou",
+            "en": "Raikou"
+        },
+        "types": [5],
+        "evolutions": []
+    },
+    {
+        "id": 244,
+        "name": {
+            "fr": "Entei",
+            "en": "Entei"
+        },
+        "types": [2],
+        "evolutions": []
+    },
+    {
+        "id": 245,
+        "name": {
+            "fr": "Suicune",
+            "en": "Suicune"
+        },
+        "types": [3],
+        "evolutions": []
+    },
+    {
+        "id": 246,
+        "name": {
+            "fr": "Embrylex",
+            "en": "Larvitar"
+        },
+        "types": [13, 9],
+        "evolutions": [
+            {
+                "id": 247,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 247,
+        "name": {
+            "fr": "Ymphect",
+            "en": "Pupitar"
+        },
+        "types": [13, 9],
+        "evolutions": [
+            {
+                "id": 248,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 248,
+        "name": {
+            "fr": "Tyranocif",
+            "en": "Tyranitar"
+        },
+        "types": [13, 16],
+        "evolutions": []
+    },
+    {
+        "id": 249,
+        "name": {
+            "fr": "Lugia",
+            "en": "Lugia"
+        },
+        "types": [11, 10],
+        "evolutions": []
+    },
+    {
+        "id": 250,
+        "name": {
+            "fr": "Ho-Oh",
+            "en": "Ho-Oh"
+        },
+        "types": [2, 10],
+        "evolutions": []
+    },
+    {
+        "id": 251,
+        "name": {
+            "fr": "Celebi",
+            "en": "Celebi"
+        },
+        "types": [11, 4],
+        "evolutions": []
+    },
+    {
+        "id": 252,
+        "name": {
+            "fr": "Arcko",
+            "en": "Treecko"
+        },
+        "types": [4],
+        "evolutions": [
+            {
+                "id": 253,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 253,
+        "name": {
+            "fr": "Massko",
+            "en": "Grovyle"
+        },
+        "types": [4],
+        "evolutions": [
+            {
+                "id": 254,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 254,
+        "name": {
+            "fr": "Jungko",
+            "en": "Sceptile"
+        },
+        "types": [4],
+        "evolutions": []
+    },
+    {
+        "id": 255,
+        "name": {
+            "fr": "Poussifeu",
+            "en": "Torchic"
+        },
+        "types": [2],
+        "evolutions": [
+            {
+                "id": 255,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 256,
+        "name": {
+            "fr": "Galifeu",
+            "en": "Combusken"
+        },
+        "types": [2, 7],
+        "evolutions": [
+            {
+                "id": 257,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 257,
+        "name": {
+            "fr": "Braségali",
+            "en": "Blaziken"
+        },
+        "types": [2, 7],
+        "evolutions": []
+    },
+    {
+        "id": 258,
+        "name": {
+            "fr": "Gobou",
+            "en": "Mudkip"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 259,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 259,
+        "name": {
+            "fr": "Flobio",
+            "en": "Marshtomp"
+        },
+        "types": [3, 9],
+        "evolutions": [
+            {
+                "id": 260,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 260,
+        "name": {
+            "fr": "Laggron",
+            "en": "Swampert"
+        },
+        "types": [3, 9],
+        "evolutions": []
+    },
+    {
+        "id": 261,
+        "name": {
+            "fr": "Medhyèna",
+            "en": "Poochyena"
+        },
+        "types": [16],
+        "evolutions": [
+            {
+                "id": 262,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 262,
+        "name": {
+            "fr": "Grahyèna",
+            "en": "Mightyena"
+        },
+        "types": [16],
+        "evolutions": []
+    },
+    {
+        "id": 263,
+        "name": {
+            "fr": "Zigzaton",
+            "en": "Zigzagoon"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 264,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 264,
+        "name": {
+            "fr": "Linéon",
+            "en": "Linoone"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 265,
+        "name": {
+            "fr": "Chenipotte",
+            "en": "Wurmple"
+        },
+        "types": [12],
+        "evolutions": [
+            {
+                "id": 266,
+                "conditions": {
+                    "candies": 25
+                }
+            },
+            {
+                "id": 268,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 266,
+        "name": {
+            "fr": "Armulys",
+            "en": "Silcoon"
+        },
+        "types": [12],
+        "evolutions": [
+            {
+                "id": 267,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 267,
+        "name": {
+            "fr": "Charmillon",
+            "en": "Beautifly"
+        },
+        "types": [12, 10],
+        "evolutions": []
+    },
+    {
+        "id": 268,
+        "name": {
+            "fr": "Blindalys",
+            "en": "Cascoon"
+        },
+        "types": [12],
+        "evolutions": [
+            {
+                "id": 269,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 269,
+        "name": {
+            "fr": "Papinox",
+            "en": "Dustox"
+        },
+        "types": [12, 8],
+        "evolutions": []
+    },
+    {
+        "id": 270,
+        "name": {
+            "fr": "Nénupiot",
+            "en": "Lotad"
+        },
+        "types": [3, 4],
+        "evolutions": [
+            {
+                "id": 271,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 271,
+        "name": {
+            "fr": "Lombre",
+            "en": "Lombre"
+        },
+        "types": [3, 4],
+        "evolutions": [
+            {
+                "id": 272,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 272,
+        "name": {
+            "fr": "Ludicolo",
+            "en": "Ludicolo"
+        },
+        "types": [3, 4],
+        "evolutions": []
+    },
+    {
+        "id": 273,
+        "name": {
+            "fr": "Grainipiot",
+            "en": "Seedot"
+        },
+        "types": [4],
+        "evolutions": [
+            {
+                "id": 274,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 274,
+        "name": {
+            "fr": "Pifeuil",
+            "en": "Nuzleaf"
+        },
+        "types": [4, 16],
+        "evolutions": [
+            {
+                "id": 275,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 275,
+        "name": {
+            "fr": "Tengalice",
+            "en": "Shiftry"
+        },
+        "types": [4, 16],
+        "evolutions": []
+    },
+    {
+        "id": 276,
+        "name": {
+            "fr": "Nirondelle",
+            "en": "Taillow"
+        },
+        "types": [1, 10],
+        "evolutions": [
+            {
+                "id": 277,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 277,
+        "name": {
+            "fr": "Hélédelle",
+            "en": "Swellow"
+        },
+        "types": [1, 10],
+        "evolutions": []
+    },
+    {
+        "id": 278,
+        "name": {
+            "fr": "Goélise",
+            "en": "Wingull"
+        },
+        "types": [3, 10],
+        "evolutions": [
+            {
+                "id": 279,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 279,
+        "name": {
+            "fr": "Bekipan",
+            "en": "Pelipper"
+        },
+        "types": [3, 10],
+        "evolutions": []
+    },
+    {
+        "id": 280,
+        "name": {
+            "fr": "Tarsal",
+            "en": "Ralts"
+        },
+        "types": [11, 18],
+        "evolutions": [
+            {
+                "id": 281,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 281,
+        "name": {
+            "fr": "Kirlia",
+            "en": "Kirlia"
+        },
+        "types": [11, 18],
+        "evolutions": [
+            {
+                "id": 282,
+                "conditions": {
+                    "candies": 100
+                }
+            },
+            {
+                "id": 475,
+                "conditions": {
+                    "candies": 100,
+                    "item": 6
+                }
+            }
+        ]
+    },
+    {
+        "id": 282,
+        "name": {
+            "fr": "Gardevoir",
+            "en": "Gardevoir"
+        },
+        "types": [11, 18],
+        "evolutions": []
+    },
+    {
+        "id": 283,
+        "name": {
+            "fr": "Arakdo",
+            "en": "Surskit"
+        },
+        "types": [12, 3],
+        "evolutions": [
+            {
+                "id": 284,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 284,
+        "name": {
+            "fr": "Maskadra",
+            "en": "Masquerain"
+        },
+        "types": [12, 10],
+        "evolutions": []
+    },
+    {
+        "id": 285,
+        "name": {
+            "fr": "Balignon",
+            "en": "Shroomish"
+        },
+        "types": [4],
+        "evolutions": [
+            {
+                "id": 286,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 286,
+        "name": {
+            "fr": "Chapignon",
+            "en": "Breloom"
+        },
+        "types": [4, 7],
+        "evolutions": []
+    },
+    {
+        "id": 287,
+        "name": {
+            "fr": "Parecool",
+            "en": "Slakoth"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 288,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 288,
+        "name": {
+            "fr": "Vigoroth",
+            "en": "Vigoroth"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 289,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 289,
+        "name": {
+            "fr": "Monaflèmit",
+            "en": "Slaking"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 290,
+        "name": {
+            "fr": "Ningale",
+            "en": "Nincada"
+        },
+        "types": [12, 9],
+        "evolutions": [
+            {
+                "id": 291,
+                "conditions": {
+                    "candies": 12
+                }
+            }
+        ]
+    },
+    {
+        "id": 291,
+        "name": {
+            "fr": "Ninjask",
+            "en": "Ninjask"
+        },
+        "types": [12, 10],
+        "evolutions": [
+            {
+                "id": 292,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 292,
+        "name": {
+            "fr": "Munja",
+            "en": "Shedinja"
+        },
+        "types": [12, 14],
+        "evolutions": []
+    },
+    {
+        "id": 293,
+        "name": {
+            "fr": "Chuchmur",
+            "en": "Whismur"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 294,
+                "conditions": {
+                    "candies": 12
+                }
+            }
+        ]
+    },
+    {
+        "id": 294,
+        "name": {
+            "fr": "Ramboum",
+            "en": "Loudred"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 295,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 295,
+        "name": {
+            "fr": "Brouhabam",
+            "en": "Exploud"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 296,
+        "name": {
+            "fr": "Makuhita",
+            "en": "Makuhita"
+        },
+        "types": [7],
+        "evolutions": [
+            {
+                "id": 297,
+                "conditions": {
+                    "candies": 45
+                }
+            }
+        ]
+    },
+    {
+        "id": 297,
+        "name": {
+            "fr": "Hariyama",
+            "en": "Hariyama"
+        },
+        "types": [7],
+        "evolutions": []
+    },
+    {
+        "id": 298,
+        "name": {
+            "fr": "Azurill",
+            "en": "Azurill"
+        },
+        "types": [1, 18],
+        "evolutions": [
+            {
+                "id": 183,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 299,
+        "name": {
+            "fr": "Tarinor",
+            "en": "Nosepass"
+        },
+        "types": [13],
+        "evolutions": [
+            {
+                "id": 476,
+                "conditions": {
+                    "candies": 50,
+                    "lure": 2
+                }
+            }
+        ]
+    },
+    {
+        "id": 300,
+        "name": {
+            "fr": "Skitty",
+            "en": "Skitty"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 301,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 301,
+        "name": {
+            "fr": "Delcatty",
+            "en": "Delcatty"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 302,
+        "name": {
+            "fr": "Ténéfix",
+            "en": "Sableye"
+        },
+        "types": [16, 14],
+        "evolutions": []
+    },
+    {
+        "id": 303,
+        "name": {
+            "fr": "Mysdibule",
+            "en": "Mawile"
+        },
+        "types": [17, 18],
+        "evolutions": []
+    },
+    {
+        "id": 304,
+        "name": {
+            "fr": "Galekid",
+            "en": "Aron"
+        },
+        "types": [17, 13],
+        "evolutions": [
+            {
+                "id": 305,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 305,
+        "name": {
+            "fr": "Galegon",
+            "en": "Lairon"
+        },
+        "types": [17, 13],
+        "evolutions": [
+            {
+                "id": 306,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 306,
+        "name": {
+            "fr": "Galeking",
+            "en": "Aggron"
+        },
+        "types": [17, 13],
+        "evolutions": []
+    },
+    {
+        "id": 307,
+        "name": {
+            "fr": "Méditikka",
+            "en": "Meditite"
+        },
+        "types": [7, 11],
+        "evolutions": [
+            {
+                "id": 308,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 308,
+        "name": {
+            "fr": "Charmina",
+            "en": "Medicham"
+        },
+        "types": [7, 11],
+        "evolutions": []
+    },
+    {
+        "id": 309,
+        "name": {
+            "fr": "Dynavolt",
+            "en": "Electrike"
+        },
+        "types": [5],
+        "evolutions": [
+            {
+                "id": 310,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 310,
+        "name": {
+            "fr": "Élecsprint",
+            "en": "Manectric"
+        },
+        "types": [5],
+        "evolutions": []
+    },
+    {
+        "id": 311,
+        "name": {
+            "fr": "Posipi",
+            "en": "Plusle"
+        },
+        "types": [5],
+        "evolutions": []
+    },
+    {
+        "id": 312,
+        "name": {
+            "fr": "Négapi",
+            "en": "Minun"
+        },
+        "types": [5],
+        "evolutions": []
+    },
+    {
+        "id": 313,
+        "name": {
+            "fr": "Muciole",
+            "en": "Volbeat"
+        },
+        "types": [12],
+        "evolutions": []
+    },
+    {
+        "id": 314,
+        "name": {
+            "fr": "Lumivole",
+            "en": "Illumise"
+        },
+        "types": [12],
+        "evolutions": []
+    },
+    {
+        "id": 315,
+        "name": {
+            "fr": "Rosélia",
+            "en": "Roselia"
+        },
+        "types": [4, 8],
+        "evolutions": [
+            {
+                "id": 407,
+                "conditions": {
+                    "candies": 100,
+                    "item": 6
+                }
+            }
+        ]
+    },
+    {
+        "id": 316,
+        "name": {
+            "fr": "Gloupti",
+            "en": "Gulpin"
+        },
+        "types": [8],
+        "evolutions": [
+            {
+                "id": 317,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 317,
+        "name": {
+            "fr": "Avaltout",
+            "en": "Swalot"
+        },
+        "types": [8],
+        "evolutions": []
+    },
+    {
+        "id": 318,
+        "name": {
+            "fr": "Carvanha",
+            "en": "Carvanha"
+        },
+        "types": [3, 16],
+        "evolutions": [
+            {
+                "id": 319,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 319,
+        "name": {
+            "fr": "Sharpedo",
+            "en": "Sharpedo"
+        },
+        "types": [3, 16],
+        "evolutions": []
+    },
+    {
+        "id": 320,
+        "name": {
+            "fr": "Wailmer",
+            "en": "Wailmer"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 321,
+                "conditions": {
+                    "candies": 400
+                }
+            }
+        ]
+    },
+    {
+        "id": 321,
+        "name": {
+            "fr": "Wailord",
+            "en": "Wailord"
+        },
+        "types": [3],
+        "evolutions": []
+    },
+    {
+        "id": 322,
+        "name": {
+            "fr": "Chamallot",
+            "en": "Numel"
+        },
+        "types": [2, 9],
+        "evolutions": [
+            {
+                "id": 323,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 323,
+        "name": {
+            "fr": "Camérupt",
+            "en": "Camerupt"
+        },
+        "types": [2, 9],
+        "evolutions": []
+    },
+    {
+        "id": 324,
+        "name": {
+            "fr": "Chartor",
+            "en": "Torkoal"
+        },
+        "types": [2],
+        "evolutions": []
+    },
+    {
+        "id": 325,
+        "name": {
+            "fr": "Spoink",
+            "en": "Spoink"
+        },
+        "types": [11],
+        "evolutions": [
+            {
+                "id": 326,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 326,
+        "name": {
+            "fr": "Groret",
+            "en": "Grumpig"
+        },
+        "types": [11],
+        "evolutions": []
+    },
+    {
+        "id": 327,
+        "name": {
+            "fr": "Spinda",
+            "en": "Spinda"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 328,
+        "name": {
+            "fr": "Kraknoix",
+            "en": "Trapinch"
+        },
+        "types": [9],
+        "evolutions": [
+            {
+                "id": 329,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 329,
+        "name": {
+            "fr": "Vibraninf",
+            "en": "Vibrava"
+        },
+        "types": [9, 15],
+        "evolutions": [
+            {
+                "id": 330,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 330,
+        "name": {
+            "fr": "Libégon",
+            "en": "Flygon"
+        },
+        "types": [9, 15],
+        "evolutions": []
+    },
+    {
+        "id": 331,
+        "name": {
+            "fr": "Cacnea",
+            "en": "Cacnea"
+        },
+        "types": [4],
+        "evolutions": [
+            {
+                "id": 332,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 332,
+        "name": {
+            "fr": "Cacturne",
+            "en": "Cacturne"
+        },
+        "types": [4, 16],
+        "evolutions": []
+    },
+    {
+        "id": 333,
+        "name": {
+            "fr": "Tylton",
+            "en": "Swablu"
+        },
+        "types": [1, 10],
+        "evolutions": [
+            {
+                "id": 334,
+                "conditions": {
+                    "candies": 400
+                }
+            }
+        ]
+    },
+    {
+        "id": 334,
+        "name": {
+            "fr": "Altaria",
+            "en": "Altaria"
+        },
+        "types": [15, 10],
+        "evolutions": []
+    },
+    {
+        "id": 335,
+        "name": {
+            "fr": "Mangriff",
+            "en": "Zangoose"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 336,
+        "name": {
+            "fr": "Séviper",
+            "en": "Seviper"
+        },
+        "types": [8],
+        "evolutions": []
+    },
+    {
+        "id": 337,
+        "name": {
+            "fr": "Séléroc",
+            "en": "Lunatone"
+        },
+        "types": [13, 11],
+        "evolutions": []
+    },
+    {
+        "id": 338,
+        "name": {
+            "fr": "Solaroc",
+            "en": "Solrock"
+        },
+        "types": [13, 11],
+        "evolutions": []
+    },
+    {
+        "id": 339,
+        "name": {
+            "fr": "Barloche",
+            "en": "Barboach"
+        },
+        "types": [3, 9],
+        "evolutions": [
+            {
+                "id": 340,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 340,
+        "name": {
+            "fr": "Barbicha",
+            "en": "Whiscash"
+        },
+        "types": [3, 9],
+        "evolutions": []
+    },
+    {
+        "id": 341,
+        "name": {
+            "fr": "Écrapince",
+            "en": "Corphish"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 342,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 342,
+        "name": {
+            "fr": "Colhomard",
+            "en": "Crawdaunt"
+        },
+        "types": [3, 16],
+        "evolutions": []
+    },
+    {
+        "id": 343,
+        "name": {
+            "fr": "Balbuto",
+            "en": "Baltoy"
+        },
+        "types": [9, 11],
+        "evolutions": [
+            {
+                "id": 344,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 344,
+        "name": {
+            "fr": "Kaorine",
+            "en": "Claydol"
+        },
+        "types": [9, 11],
+        "evolutions": []
+    },
+    {
+        "id": 345,
+        "name": {
+            "fr": "Lilia",
+            "en": "Lileep"
+        },
+        "types": [13, 4],
+        "evolutions": [
+            {
+                "id": 346,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 346,
+        "name": {
+            "fr": "Vacilys",
+            "en": "Cradily"
+        },
+        "types": [13, 4],
+        "evolutions": []
+    },
+    {
+        "id": 347,
+        "name": {
+            "fr": "Anorith",
+            "en": "Anorith"
+        },
+        "types": [13, 12],
+        "evolutions": [
+            {
+                "id": 348,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 348,
+        "name": {
+            "fr": "Armaldo",
+            "en": "Armaldo"
+        },
+        "types": [13, 12],
+        "evolutions": []
+    },
+    {
+        "id": 349,
+        "name": {
+            "fr": "Barpau",
+            "en": "Feebas"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 350,
+                "conditions": {
+                    "candies": 100,
+                    "walk": 20
+                }
+            }
+        ]
+    },
+    {
+        "id": 350,
+        "name": {
+            "fr": "Milobellus",
+            "en": "Milotic"
+        },
+        "types": [3],
+        "evolutions": []
+    },
+    {
+        "id": 351,
+        "name": {
+            "fr": "Morphéo",
+            "en": "Castform"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 352,
+        "name": {
+            "fr": "Kecleon",
+            "en": "Kecleon"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 353,
+        "name": {
+            "fr": "Polichombr",
+            "en": "Shuppet"
+        },
+        "types": [14],
+        "evolutions": [
+            {
+                "id": 354,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 354,
+        "name": {
+            "fr": "Branette",
+            "en": "Banette"
+        },
+        "types": [14],
+        "evolutions": []
+    },
+    {
+        "id": 355,
+        "name": {
+            "fr": "Skelénox",
+            "en": "Duskull"
+        },
+        "types": [14],
+        "evolutions": [
+            {
+                "id": 356,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 356,
+        "name": {
+            "fr": "Téraclope",
+            "en": "Dusclops"
+        },
+        "types": [14],
+        "evolutions": [
+            {
+                "id": 477,
+                "conditions": {
+                    "candies": 100,
+                    "item": 6
+                }
+            }
+        ]
+    },
+    {
+        "id": 357,
+        "name": {
+            "fr": "Tropius",
+            "en": "Tropius"
+        },
+        "types": [4, 10],
+        "evolutions": []
+    },
+    {
+        "id": 358,
+        "name": {
+            "fr": "Éoko",
+            "en": "Chimecho"
+        },
+        "types": [11],
+        "evolutions": []
+    },
+    {
+        "id": 359,
+        "name": {
+            "fr": "Absol",
+            "en": "Absol"
+        },
+        "types": [16],
+        "evolutions": []
+    },
+    {
+        "id": 360,
+        "name": {
+            "fr": "Okéoké",
+            "en": "Wynaut"
+        },
+        "types": [11],
+        "evolutions": [
+            {
+                "id": 202,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 361,
+        "name": {
+            "fr": "Stalgamin",
+            "en": "Snorunt"
+        },
+        "types": [6],
+        "evolutions": [
+            {
+                "id": 362,
+                "conditions": {
+                    "candies": 100
+                }
+            },
+            {
+                "id": 478,
+                "conditions": {
+                    "candies": 100,
+                    "item": 6
+                }
+            }
+        ]
+    },
+    {
+        "id": 362,
+        "name": {
+            "fr": "Oniglali",
+            "en": "Glalie"
+        },
+        "types": [6],
+        "evolutions": []
+    },
+    {
+        "id": 363,
+        "name": {
+            "fr": "Obalie",
+            "en": "Spheal"
+        },
+        "types": [6, 3],
+        "evolutions": [
+            {
+                "id": 364,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 364,
+        "name": {
+            "fr": "Phogleur",
+            "en": "Sealeo"
+        },
+        "types": [6, 3],
+        "evolutions": [
+            {
+                "id": 365,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 365,
+        "name": {
+            "fr": "Kaimorse",
+            "en": "Walrein"
+        },
+        "types": [6, 3],
+        "evolutions": []
+    },
+    {
+        "id": 366,
+        "name": {
+            "fr": "Coquiperl",
+            "en": "Clamperl"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 367,
+                "conditions": {
+                    "candies": 50
+                }
+            },
+            {
+                "id": 368,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 367,
+        "name": {
+            "fr": "Serpang",
+            "en": "Huntail"
+        },
+        "types": [3],
+        "evolutions": []
+    },
+    {
+        "id": 368,
+        "name": {
+            "fr": "Rosabyss",
+            "en": "Gorebyss"
+        },
+        "types": [3],
+        "evolutions": []
+    },
+    {
+        "id": 369,
+        "name": {
+            "fr": "Relicanth",
+            "en": "Relicanth"
+        },
+        "types": [3, 13],
+        "evolutions": []
+    },
+    {
+        "id": 370,
+        "name": {
+            "fr": "Lovdisc",
+            "en": "Luvdisc"
+        },
+        "types": [3],
+        "evolutions": []
+    },
+    {
+        "id": 371,
+        "name": {
+            "fr": "Draby",
+            "en": "Bagon"
+        },
+        "types": [15],
+        "evolutions": [
+            {
+                "id": 372,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 372,
+        "name": {
+            "fr": "Drackhaus",
+            "en": "Shelgon"
+        },
+        "types": [15],
+        "evolutions": [
+            {
+                "id": 373,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 373,
+        "name": {
+            "fr": "Drattak",
+            "en": "Salamence"
+        },
+        "types": [15, 10],
+        "evolutions": []
+    },
+    {
+        "id": 374,
+        "name": {
+            "fr": "Terhal",
+            "en": "Beldum"
+        },
+        "types": [17, 11],
+        "evolutions": [
+            {
+                "id": 375,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 375,
+        "name": {
+            "fr": "Métang",
+            "en": "Metang"
+        },
+        "types": [17, 11],
+        "evolutions": [
+            {
+                "id": 376,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 376,
+        "name": {
+            "fr": "Métalosse",
+            "en": "Metagross"
+        },
+        "types": [17, 11],
+        "evolutions": []
+    },
+    {
+        "id": 377,
+        "name": {
+            "fr": "Regirock",
+            "en": "Regirock"
+        },
+        "types": [13],
+        "evolutions": []
+    },
+    {
+        "id": 378,
+        "name": {
+            "fr": "Regice",
+            "en": "Regice"
+        },
+        "types": [6],
+        "evolutions": []
+    },
+    {
+        "id": 379,
+        "name": {
+            "fr": "Registeel",
+            "en": "Registeel"
+        },
+        "types": [17],
+        "evolutions": []
+    },
+    {
+        "id": 380,
+        "name": {
+            "fr": "Latias",
+            "en": "Latias"
+        },
+        "types": [15, 11],
+        "evolutions": []
+    },
+    {
+        "id": 381,
+        "name": {
+            "fr": "Latios",
+            "en": "Latios"
+        },
+        "types": [15, 11],
+        "evolutions": []
+    },
+    {
+        "id": 382,
+        "name": {
+            "fr": "Kyogre",
+            "en": "Kyogre"
+        },
+        "types": [3],
+        "evolutions": []
+    },
+    {
+        "id": 383,
+        "name": {
+            "fr": "Groudon",
+            "en": "Groudon"
+        },
+        "types": [9],
+        "evolutions": []
+    },
+    {
+        "id": 384,
+        "name": {
+            "fr": "Rayquaza",
+            "en": "Rayquaza"
+        },
+        "types": [15, 10],
+        "evolutions": []
+    },
+    {
+        "id": 385,
+        "name": {
+            "fr": "Jirachi",
+            "en": "Jirachi"
+        },
+        "types": [17, 11],
+        "evolutions": []
+    },
+    {
+        "id": 386,
+        "name": {
+            "fr": "Deoxys",
+            "en": "Deoxys"
+        },
+        "types": [11],
+        "evolutions": []
+    },
+    {
+        "id": 387,
+        "name": {
+            "fr": "Tortipouss",
+            "en": "Turtwig"
+        },
+        "types": [4],
+        "evolutions": [
+            {
+                "id": 388,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 388,
+        "name": {
+            "fr": "Boskara",
+            "en": "Grotle"
+        },
+        "types": [4],
+        "evolutions": [
+            {
+                "id": 389,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 389,
+        "name": {
+            "fr": "Torterra",
+            "en": "Torterra"
+        },
+        "types": [4, 9],
+        "evolutions": []
+    },
+    {
+        "id": 390,
+        "name": {
+            "fr": "Ouisticram",
+            "en": "Chimchar"
+        },
+        "types": [2],
+        "evolutions": [
+            {
+                "id": 391,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 391,
+        "name": {
+            "fr": "Chimpenfeu",
+            "en": "Monferno"
+        },
+        "types": [2, 7],
+        "evolutions": [
+            {
+                "id": 392,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 392,
+        "name": {
+            "fr": "Simiabraz",
+            "en": "Infernape"
+        },
+        "types": [2, 7],
+        "evolutions": []
+    },
+    {
+        "id": 393,
+        "name": {
+            "fr": "Tiplouf",
+            "en": "Piplup"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 394,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 394,
+        "name": {
+            "fr": "Prinplouf",
+            "en": "Prinplup"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 395,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 395,
+        "name": {
+            "fr": "Pingoléon",
+            "en": "Empoleon"
+        },
+        "types": [3, 17],
+        "evolutions": []
+    },
+    {
+        "id": 396,
+        "name": {
+            "fr": "Étourmi",
+            "en": "Starly"
+        },
+        "types": [1, 10],
+        "evolutions": [
+            {
+                "id": 397,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 397,
+        "name": {
+            "fr": "Étourvol",
+            "en": "Staravia"
+        },
+        "types": [1, 10],
+        "evolutions": [
+            {
+                "id": 398,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 398,
+        "name": {
+            "fr": "Étouraptor",
+            "en": "Staraptor"
+        },
+        "types": [1, 10],
+        "evolutions": []
+    },
+    {
+        "id": 399,
+        "name": {
+            "fr": "Keunotor",
+            "en": "Bidoof"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 400,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 400,
+        "name": {
+            "fr": "Castorno",
+            "en": "Bibarel"
+        },
+        "types": [1, 3],
+        "evolutions": []
+    },
+    {
+        "id": 401,
+        "name": {
+            "fr": "Crikzik",
+            "en": "Kricketot"
+        },
+        "types": [12],
+        "evolutions": [
+            {
+                "id": 402,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 402,
+        "name": {
+            "fr": "Mélokrik",
+            "en": "Kricketune"
+        },
+        "types": [12],
+        "evolutions": []
+    },
+    {
+        "id": 403,
+        "name": {
+            "fr": "Lixy",
+            "en": "Shinx"
+        },
+        "types": [5],
+        "evolutions": [
+            {
+                "id": 404,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 404,
+        "name": {
+            "fr": "Luxio",
+            "en": "Luxio"
+        },
+        "types": [5],
+        "evolutions": [
+            {
+                "id": 405,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 405,
+        "name": {
+            "fr": "Luxray",
+            "en": "Luxray"
+        },
+        "types": [5],
+        "evolutions": []
+    },
+    {
+        "id": 406,
+        "name": {
+            "fr": "Rozbouton",
+            "en": "Budew"
+        },
+        "types": [4, 8],
+        "evolutions": [
+            {
+                "id": 315,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 407,
+        "name": {
+            "fr": "Roserade",
+            "en": "Roserade"
+        },
+        "types": [4, 8],
+        "evolutions": []
+    },
+    {
+        "id": 408,
+        "name": {
+            "fr": "Kranidos",
+            "en": "Cranidos"
+        },
+        "types": [13],
+        "evolutions": [
+            {
+                "id": 409,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 409,
+        "name": {
+            "fr": "Charkos",
+            "en": "Rampardos"
+        },
+        "types": [13],
+        "evolutions": []
+    },
+    {
+        "id": 410,
+        "name": {
+            "fr": "Dinoclier",
+            "en": "Shieldon"
+        },
+        "types": [13, 17],
+        "evolutions": [
+            {
+                "id": 411,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 411,
+        "name": {
+            "fr": "Bastiodon",
+            "en": "Bastiodon"
+        },
+        "types": [13, 17],
+        "evolutions": []
+    },
+    {
+        "id": 412,
+        "name": {
+            "fr": "Cheniti",
+            "en": "Burmy"
+        },
+        "types": [12],
+        "evolutions": [
+            {
+                "id": 413,
+                "conditions": {
+                    "candies": 50,
+                    "gender": "female"
+                }
+            },
+            {
+                "id": 414,
+                "conditions": {
+                    "candies": 50,
+                    "gender": "male"
+                }
+            }
+        ]
+    },
+    {
+        "id": 413,
+        "name": {
+            "fr": "Cheniselle",
+            "en": "Wormadam"
+        },
+        "types": [12, 4],
+        "evolutions": []
+    },
+    {
+        "id": 414,
+        "name": {
+            "fr": "Papilord",
+            "en": "Mothim"
+        },
+        "types": [12, 10],
+        "evolutions": []
+    },
+    {
+        "id": 415,
+        "name": {
+            "fr": "Apitrini",
+            "en": "Combee"
+        },
+        "types": [12, 10],
+        "evolutions": [
+            {
+                "id": 416,
+                "conditions": {
+                    "candies": 50,
+                    "gender": "female"
+                }
+            }
+        ]
+    },
+    {
+        "id": 416,
+        "name": {
+            "fr": "Apireine",
+            "en": "Vespiquen"
+        },
+        "types": [12, 10],
+        "evolutions": []
+    },
+    {
+        "id": 417,
+        "name": {
+            "fr": "Pachirisu",
+            "en": "Pachirisu"
+        },
+        "types": [5],
+        "evolutions": []
+    },
+    {
+        "id": 418,
+        "name": {
+            "fr": "Mustébouée",
+            "en": "Buizel"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 419,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 419,
+        "name": {
+            "fr": "Mustéflott",
+            "en": "Floatzel"
+        },
+        "types": [3],
+        "evolutions": []
+    },
+    {
+        "id": 420,
+        "name": {
+            "fr": "Ceribou",
+            "en": "Cherubi"
+        },
+        "types": [4],
+        "evolutions": [
+            {
+                "id": 421,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 421,
+        "name": {
+            "fr": "Ceriflor",
+            "en": "Cherrim"
+        },
+        "types": [4],
+        "evolutions": []
+    },
+    {
+        "id": 422,
+        "name": {
+            "fr": "Sancoki",
+            "en": "Shellos"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 423,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 423,
+        "name": {
+            "fr": "Tritosor",
+            "en": "Gastrodon"
+        },
+        "types": [3, 9],
+        "evolutions": []
+    },
+    {
+        "id": 424,
+        "name": {
+            "fr": "Capidextre",
+            "en": "Ambipom"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 425,
+        "name": {
+            "fr": "Baudrive",
+            "en": "Drifloon"
+        },
+        "types": [14, 10],
+        "evolutions": [
+            {
+                "id": 426,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 426,
+        "name": {
+            "fr": "Grodrive",
+            "en": "Drifblim"
+        },
+        "types": [14, 10],
+        "evolutions": []
+    },
+    {
+        "id": 427,
+        "name": {
+            "fr": "Laporeille",
+            "en": "Buneary"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 428,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 428,
+        "name": {
+            "fr": "Lockpin",
+            "en": "Lopunny"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 429,
+        "name": {
+            "fr": "Magirêve",
+            "en": "Mismagius"
+        },
+        "types": [14],
+        "evolutions": []
+    },
+    {
+        "id": 430,
+        "name": {
+            "fr": "Corboss",
+            "en": "Honchkrow"
+        },
+        "types": [16, 10],
+        "evolutions": []
+    },
+    {
+        "id": 431,
+        "name": {
+            "fr": "Chaglam",
+            "en": "Glameow"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 432,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 432,
+        "name": {
+            "fr": "Chaffreux",
+            "en": "Purugly"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 433,
+        "name": {
+            "fr": "Korillon",
+            "en": "Chingling"
+        },
+        "types": [11],
+        "evolutions": [
+            {
+                "id": 358,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 434,
+        "name": {
+            "fr": "Moufouette",
+            "en": "Stunky"
+        },
+        "types": [8, 16],
+        "evolutions": [
+            {
+                "id": 435,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 435,
+        "name": {
+            "fr": "Moufflair",
+            "en": "Skuntank"
+        },
+        "types": [8, 16],
+        "evolutions": []
+    },
+    {
+        "id": 436,
+        "name": {
+            "fr": "Archéomire",
+            "en": "Bronzor"
+        },
+        "types": [17, 11],
+        "evolutions": [
+            {
+                "id": 437,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 437,
+        "name": {
+            "fr": "Archéodong",
+            "en": "Bronzong"
+        },
+        "types": [17, 11],
+        "evolutions": []
+    },
+    {
+        "id": 438,
+        "name": {
+            "fr": "Manzaï",
+            "en": "Bonsly"
+        },
+        "types": [13],
+        "evolutions": [
+            {
+                "id": 185,
+                "conditions": {
+                    "candies": 50,
+                    "walk": 15
+                }
+            }
+        ]
+    },
+    {
+        "id": 439,
+        "name": {
+            "fr": "Mime Jr.",
+            "en": "Mime Jr."
+        },
+        "types": [11, 18],
+        "evolutions": [
+            {
+                "id": 122,
+                "conditions": {
+                    "candies": 50,
+                    "walk": 15
+                }
+            }
+        ]
+    },
+    {
+        "id": 440,
+        "name": {
+            "fr": "Ptiravi",
+            "en": "Happiny"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 113,
+                "conditions": {
+                    "candies": 50,
+                    "walk": 15
+                }
+            }
+        ]
+    },
+    {
+        "id": 441,
+        "name": {
+            "fr": "Pijako",
+            "en": "Chatot"
+        },
+        "types": [1, 10],
+        "evolutions": []
+    },
+    {
+        "id": 442,
+        "name": {
+            "fr": "Spiritomb",
+            "en": "Spiritomb"
+        },
+        "types": [14, 16],
+        "evolutions": []
+    },
+    {
+        "id": 443,
+        "name": {
+            "fr": "Griknot",
+            "en": "Gible"
+        },
+        "types": [15, 9],
+        "evolutions": [
+            {
+                "id": 444,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 444,
+        "name": {
+            "fr": "Carmache",
+            "en": "Gabite"
+        },
+        "types": [15, 9],
+        "evolutions": [
+            {
+                "id": 445,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 445,
+        "name": {
+            "fr": "Carchacrok",
+            "en": "Garchomp"
+        },
+        "types": [15, 9],
+        "evolutions": []
+    },
+    {
+        "id": 446,
+        "name": {
+            "fr": "Goinfrex",
+            "en": "Munchlax"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 143,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 447,
+        "name": {
+            "fr": "Riolu",
+            "en": "Riolu"
+        },
+        "types": [7],
+        "evolutions": [
+            {
+                "id": 448,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 448,
+        "name": {
+            "fr": "Lucario",
+            "en": "Lucario"
+        },
+        "types": [7, 17],
+        "evolutions": []
+    },
+    {
+        "id": 449,
+        "name": {
+            "fr": "Hippopotas",
+            "en": "Hippopotas"
+        },
+        "types": [9],
+        "evolutions": [
+            {
+                "id": 450,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 450,
+        "name": {
+            "fr": "Hippodocus",
+            "en": "Hippowdon"
+        },
+        "types": [9],
+        "evolutions": []
+    },
+    {
+        "id": 451,
+        "name": {
+            "fr": "Rapion",
+            "en": "Skorupi"
+        },
+        "types": [8, 12],
+        "evolutions": [
+            {
+                "id": 452,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 452,
+        "name": {
+            "fr": "Drascore",
+            "en": "Drapion"
+        },
+        "types": [8, 16],
+        "evolutions": []
+    },
+    {
+        "id": 453,
+        "name": {
+            "fr": "Cradopaud",
+            "en": "Croagunk"
+        },
+        "types": [8, 7],
+        "evolutions": [
+            {
+                "id": 454,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 454,
+        "name": {
+            "fr": "Coatox",
+            "en": "Toxicroak"
+        },
+        "types": [8, 7],
+        "evolutions": []
+    },
+    {
+        "id": 455,
+        "name": {
+            "fr": "Vortente",
+            "en": "Carnivine"
+        },
+        "types": [4],
+        "evolutions": []
+    },
+    {
+        "id": 456,
+        "name": {
+            "fr": "Écayon",
+            "en": "Finneon"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 457,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 457,
+        "name": {
+            "fr": "Luminéon",
+            "en": "Lumineon"
+        },
+        "types": [3],
+        "evolutions": []
+    },
+    {
+        "id": 458,
+        "name": {
+            "fr": "Babimanta",
+            "en": "Mantyke"
+        },
+        "types": [3, 10],
+        "evolutions": [
+            {
+                "id": 226,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 459,
+        "name": {
+            "fr": "Blizzi",
+            "en": "Snover"
+        },
+        "types": [4, 6],
+        "evolutions": [
+            {
+                "id": 460,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 460,
+        "name": {
+            "fr": "Blizzaroi",
+            "en": "Abomasnow"
+        },
+        "types": [4, 6],
+        "evolutions": []
+    },
+    {
+        "id": 461,
+        "name": {
+            "fr": "Dimoret",
+            "en": "Weavile"
+        },
+        "types": [16, 6],
+        "evolutions": []
+    },
+    {
+        "id": 462,
+        "name": {
+            "fr": "Magnézone",
+            "en": "Magnezone"
+        },
+        "types": [5, 17],
+        "evolutions": []
+    },
+    {
+        "id": 463,
+        "name": {
+            "fr": "Coudlangue",
+            "en": "Lickilicky"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 464,
+        "name": {
+            "fr": "Rhinastoc",
+            "en": "Rhyperior"
+        },
+        "types": [9, 13],
+        "evolutions": []
+    },
+    {
+        "id": 465,
+        "name": {
+            "fr": "Bouldeneu",
+            "en": "Tangrowth"
+        },
+        "types": [4],
+        "evolutions": []
+    },
+    {
+        "id": 466,
+        "name": {
+            "fr": "Élekable",
+            "en": "Electivire"
+        },
+        "types": [5],
+        "evolutions": []
+    },
+    {
+        "id": 467,
+        "name": {
+            "fr": "Maganon",
+            "en": "Magmortar"
+        },
+        "types": [2],
+        "evolutions": []
+    },
+    {
+        "id": 468,
+        "name": {
+            "fr": "Togekiss",
+            "en": "Togekiss"
+        },
+        "types": [18, 10],
+        "evolutions": []
+    },
+    {
+        "id": 469,
+        "name": {
+            "fr": "Yanmega",
+            "en": "Yanmega"
+        },
+        "types": [12, 10],
+        "evolutions": []
+    },
+    {
+        "id": 470,
+        "name": {
+            "fr": "Phyllali",
+            "en": "Leafeon"
+        },
+        "types": [4],
+        "evolutions": []
+    },
+    {
+        "id": 471,
+        "name": {
+            "fr": "Givrali",
+            "en": "Glaceon"
+        },
+        "types": [6],
+        "evolutions": []
+    },
+    {
+        "id": 472,
+        "name": {
+            "fr": "Scorvol",
+            "en": "Gliscor"
+        },
+        "types": [9, 10],
+        "evolutions": []
+    },
+    {
+        "id": 473,
+        "name": {
+            "fr": "Mammochon",
+            "en": "Mamoswine"
+        },
+        "types": [6, 9],
+        "evolutions": []
+    },
+    {
+        "id": 474,
+        "name": {
+            "fr": "Porygon-Z",
+            "en": "Porygon-Z"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 475,
+        "name": {
+            "fr": "Gallame",
+            "en": "Gallade"
+        },
+        "types": [11, 7],
+        "evolutions": []
+    },
+    {
+        "id": 476,
+        "name": {
+            "fr": "Tarinorme",
+            "en": "Probopass"
+        },
+        "types": [13, 17],
+        "evolutions": []
+    },
+    {
+        "id": 477,
+        "name": {
+            "fr": "Noctunoir",
+            "en": "Dusknoir"
+        },
+        "types": [14],
+        "evolutions": []
+    },
+    {
+        "id": 478,
+        "name": {
+            "fr": "Momartik",
+            "en": "Froslass"
+        },
+        "types": [6, 14],
+        "evolutions": []
+    },
+    {
+        "id": 479,
+        "name": {
+            "fr": "Motisma",
+            "en": "Rotom"
+        },
+        "types": [5, 14],
+        "evolutions": []
+    },
+    {
+        "id": 480,
+        "name": {
+            "fr": "Créhelf",
+            "en": "Uxie"
+        },
+        "types": [11],
+        "evolutions": []
+    },
+    {
+        "id": 481,
+        "name": {
+            "fr": "Créfollet",
+            "en": "Mesprit"
+        },
+        "types": [11],
+        "evolutions": []
+    },
+    {
+        "id": 482,
+        "name": {
+            "fr": "Créfadet",
+            "en": "Azelf"
+        },
+        "types": [11],
+        "evolutions": []
+    },
+    {
+        "id": 483,
+        "name": {
+            "fr": "Dialga",
+            "en": "Dialga"
+        },
+        "types": [17, 15],
+        "evolutions": []
+    },
+    {
+        "id": 484,
+        "name": {
+            "fr": "Palkia",
+            "en": "Palkia"
+        },
+        "types": [3, 15],
+        "evolutions": []
+    },
+    {
+        "id": 485,
+        "name": {
+            "fr": "Heatran",
+            "en": "Heatran"
+        },
+        "types": [2, 17],
+        "evolutions": []
+    },
+    {
+        "id": 486,
+        "name": {
+            "fr": "Regigigas",
+            "en": "Regigigas"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 487,
+        "name": {
+            "fr": "Giratina",
+            "en": "Giratina"
+        },
+        "types": [14, 15],
+        "evolutions": []
+    },
+    {
+        "id": 488,
+        "name": {
+            "fr": "Cresselia",
+            "en": "Cresselia"
+        },
+        "types": [11],
+        "evolutions": []
+    },
+    {
+        "id": 489,
+        "name": {
+            "fr": "Phione",
+            "en": "Phione"
+        },
+        "types": [3],
+        "evolutions": []
+    },
+    {
+        "id": 490,
+        "name": {
+            "fr": "Manaphy",
+            "en": "Manaphy"
+        },
+        "types": [3],
+        "evolutions": []
+    },
+    {
+        "id": 491,
+        "name": {
+            "fr": "Darkrai",
+            "en": "Darkrai"
+        },
+        "types": [16],
+        "evolutions": []
+    },
+    {
+        "id": 492,
+        "name": {
+            "fr": "Shaymin",
+            "en": "Shaymin"
+        },
+        "types": [4],
+        "evolutions": []
+    },
+    {
+        "id": 493,
+        "name": {
+            "fr": "Arceus",
+            "en": "Arceus"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 494,
+        "name": {
+            "fr": "Victini",
+            "en": "Victini"
+        },
+        "types": [11, 2],
+        "evolutions": []
+    },
+    {
+        "id": 495,
+        "name": {
+            "fr": "Vipélierre",
+            "en": "Snivy"
+        },
+        "types": [4],
+        "evolutions": [
+            {
+                "id": 496,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 496,
+        "name": {
+            "fr": "Lianaja",
+            "en": "Servine"
+        },
+        "types": [4],
+        "evolutions": [
+            {
+                "id": 497,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 497,
+        "name": {
+            "fr": "Majaspic",
+            "en": "Serperior"
+        },
+        "types": [4],
+        "evolutions": []
+    },
+    {
+        "id": 498,
+        "name": {
+            "fr": "Gruikui",
+            "en": "Tepig"
+        },
+        "types": [2],
+        "evolutions": [
+            {
+                "id": 499,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 499,
+        "name": {
+            "fr": "Grotichon",
+            "en": "Pignite"
+        },
+        "types": [2, 7],
+        "evolutions": [
+            {
+                "id": 500,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 500,
+        "name": {
+            "fr": "Roitiflam",
+            "en": "Emboar"
+        },
+        "types": [2, 7],
+        "evolutions": []
+    },
+    {
+        "id": 501,
+        "name": {
+            "fr": "Moustillon",
+            "en": "Oshawott"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 502,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 502,
+        "name": {
+            "fr": "Mateloutre",
+            "en": "Dewott"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 503,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 503,
+        "name": {
+            "fr": "Clamiral",
+            "en": "Samurott"
+        },
+        "types": [3],
+        "evolutions": []
+    },
+    {
+        "id": 504,
+        "name": {
+            "fr": "Ratentif",
+            "en": "Patrat"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 505,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 505,
+        "name": {
+            "fr": "Miradar",
+            "en": "Watchog"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 506,
+        "name": {
+            "fr": "Ponchiot",
+            "en": "Lillipup"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 507,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 507,
+        "name": {
+            "fr": "Ponchien",
+            "en": "Herdier"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 508,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 508,
+        "name": {
+            "fr": "Mastouffe",
+            "en": "Stoutland"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 509,
+        "name": {
+            "fr": "Chacripan",
+            "en": "Purrloin"
+        },
+        "types": [16],
+        "evolutions": [
+            {
+                "id": 510,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 510,
+        "name": {
+            "fr": "Léopardus",
+            "en": "Liepard"
+        },
+        "types": [16],
+        "evolutions": []
+    },
+    {
+        "id": 511,
+        "name": {
+            "fr": "Feuillajou",
+            "en": "Pansage"
+        },
+        "types": [4],
+        "evolutions": [
+            {
+                "id": 512,
+                "conditions": {
+                    "candies": 50,
+                    "item": 7
+                }
+            }
+        ]
+    },
+    {
+        "id": 512,
+        "name": {
+            "fr": "Feuiloutan",
+            "en": "Simisage"
+        },
+        "types": [4],
+        "evolutions": []
+    },
+    {
+        "id": 513,
+        "name": {
+            "fr": "Flamajou",
+            "en": "Pansear"
+        },
+        "types": [2],
+        "evolutions": [
+            {
+                "id": 514,
+                "conditions": {
+                    "candies": 50,
+                    "item": 7
+                }
+            }
+        ]
+    },
+    {
+        "id": 514,
+        "name": {
+            "fr": "Flamoutan",
+            "en": "Simisear"
+        },
+        "types": [2],
+        "evolutions": []
+    },
+    {
+        "id": 515,
+        "name": {
+            "fr": "Flotajou",
+            "en": "Panpour"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 516,
+                "conditions": {
+                    "candies": 50,
+                    "item": 7
+                }
+            }
+        ]
+    },
+    {
+        "id": 516,
+        "name": {
+            "fr": "Flotoutan",
+            "en": "Simipour"
+        },
+        "types": [3],
+        "evolutions": []
+    },
+    {
+        "id": 517,
+        "name": {
+            "fr": "Munna",
+            "en": "Munna"
+        },
+        "types": [11],
+        "evolutions": [
+            {
+                "id": 518,
+                "conditions": {
+                    "candies": 50,
+                    "item": 7
+                }
+            }
+        ]
+    },
+    {
+        "id": 518,
+        "name": {
+            "fr": "Mushana",
+            "en": "Musharna"
+        },
+        "types": [11],
+        "evolutions": []
+    },
+    {
+        "id": 519,
+        "name": {
+            "fr": "Poichigeon",
+            "en": "Pidove"
+        },
+        "types": [1, 10],
+        "evolutions": [
+            {
+                "id": 520,
+                "conditions": {
+                    "candies": 12
+                }
+            }
+        ]
+    },
+    {
+        "id": 520,
+        "name": {
+            "fr": "Colombeau",
+            "en": "Tranquill"
+        },
+        "types": [1, 10],
+        "evolutions": [
+            {
+                "id": 521,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 521,
+        "name": {
+            "fr": "Déflaisan",
+            "en": "Unfezant"
+        },
+        "types": [1, 10],
+        "evolutions": []
+    },
+    {
+        "id": 522,
+        "name": {
+            "fr": "Zébibron",
+            "en": "Blitzle"
+        },
+        "types": [5],
+        "evolutions": [
+            {
+                "id": 523,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 523,
+        "name": {
+            "fr": "Zéblitz",
+            "en": "Zebstrika"
+        },
+        "types": [5],
+        "evolutions": []
+    },
+    {
+        "id": 524,
+        "name": {
+            "fr": "Nodulithe",
+            "en": "Roggenrola"
+        },
+        "types": [13],
+        "evolutions": [
+            {
+                "id": 525,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 525,
+        "name": {
+            "fr": "Géolithe",
+            "en": "Boldore"
+        },
+        "types": [13],
+        "evolutions": [
+            {
+                "id": 526,
+                "conditions": {
+                    "candies": 200
+                }
+            }
+        ]
+    },
+    {
+        "id": 526,
+        "name": {
+            "fr": "Gigalithe",
+            "en": "Gigalith"
+        },
+        "types": [13],
+        "evolutions": []
+    },
+    {
+        "id": 527,
+        "name": {
+            "fr": "Chovsourir",
+            "en": "Woobat"
+        },
+        "types": [11, 10],
+        "evolutions": [
+            {
+                "id": 528,
+                "conditions": {
+                    "candies": 50,
+                    "walk": 1
+                }
+            }
+        ]
+    },
+    {
+        "id": 528,
+        "name": {
+            "fr": "Rhinolove",
+            "en": "Swoobat"
+        },
+        "types": [11, 10],
+        "evolutions": []
+    },
+    {
+        "id": 529,
+        "name": {
+            "fr": "Rototaupe",
+            "en": "Drilbur"
+        },
+        "types": [9],
+        "evolutions": [
+            {
+                "id": 530,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 530,
+        "name": {
+            "fr": "Minotaupe",
+            "en": "Excadrill"
+        },
+        "types": [9, 17],
+        "evolutions": []
+    },
+    {
+        "id": 531,
+        "name": {
+            "fr": "Nanméouïe",
+            "en": "Audino"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 532,
+        "name": {
+            "fr": "Charpenti",
+            "en": "Timburr"
+        },
+        "types": [7],
+        "evolutions": [
+            {
+                "id": 533,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 533,
+        "name": {
+            "fr": "Ouvrifier",
+            "en": "Gurdurr"
+        },
+        "types": [7],
+        "evolutions": [
+            {
+                "id": 534,
+                "conditions": {
+                    "candies": 200
+                }
+            }
+        ]
+    },
+    {
+        "id": 534,
+        "name": {
+            "fr": "Bétochef",
+            "en": "Conkeldurr"
+        },
+        "types": [7],
+        "evolutions": []
+    },
+    {
+        "id": 535,
+        "name": {
+            "fr": "Tritonde",
+            "en": "Tympole"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 536,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 536,
+        "name": {
+            "fr": "Batracné",
+            "en": "Palpitoad"
+        },
+        "types": [3, 9],
+        "evolutions": [
+            {
+                "id": 537,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 537,
+        "name": {
+            "fr": "Crapustule",
+            "en": "Seismitoad"
+        },
+        "types": [3, 9],
+        "evolutions": []
+    },
+    {
+        "id": 538,
+        "name": {
+            "fr": "Judokrak",
+            "en": "Throh"
+        },
+        "types": [7],
+        "evolutions": []
+    },
+    {
+        "id": 539,
+        "name": {
+            "fr": "Karaclée",
+            "en": "Sawk"
+        },
+        "types": [7],
+        "evolutions": []
+    },
+    {
+        "id": 540,
+        "name": {
+            "fr": "Larveyette",
+            "en": "Sewaddle"
+        },
+        "types": [12, 4],
+        "evolutions": [
+            {
+                "id": 541,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 541,
+        "name": {
+            "fr": "Couverdure",
+            "en": "Swadloon"
+        },
+        "types": [12, 4],
+        "evolutions": [
+            {
+                "id": 542,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 542,
+        "name": {
+            "fr": "Manternel",
+            "en": "Leavanny"
+        },
+        "types": [12, 4],
+        "evolutions": []
+    },
+    {
+        "id": 543,
+        "name": {
+            "fr": "Venipatte",
+            "en": "Venipede"
+        },
+        "types": [12, 8],
+        "evolutions": [
+            {
+                "id": 544,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 544,
+        "name": {
+            "fr": "Scobolide",
+            "en": "Whirlipede"
+        },
+        "types": [12, 8],
+        "evolutions": [
+            {
+                "id": 545,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 545,
+        "name": {
+            "fr": "Brutapode",
+            "en": "Scolipede"
+        },
+        "types": [12, 8],
+        "evolutions": []
+    },
+    {
+        "id": 546,
+        "name": {
+            "fr": "Doudouvet",
+            "en": "Cottonee"
+        },
+        "types": [4, 18],
+        "evolutions": [
+            {
+                "id": 547,
+                "conditions": {
+                    "candies": 50,
+                    "item": 4
+                }
+            }
+        ]
+    },
+    {
+        "id": 547,
+        "name": {
+            "fr": "Farfaduvet",
+            "en": "Whimsicott"
+        },
+        "types": [4, 18],
+        "evolutions": []
+    },
+    {
+        "id": 548,
+        "name": {
+            "fr": "Chlorobule",
+            "en": "Petilil"
+        },
+        "types": [4],
+        "evolutions": [
+            {
+                "id": 549,
+                "conditions": {
+                    "candies": 50,
+                    "item": 4
+                }
+            }
+        ]
+    },
+    {
+        "id": 549,
+        "name": {
+            "fr": "Fragilady",
+            "en": "Lilligant"
+        },
+        "types": [4],
+        "evolutions": []
+    },
+    {
+        "id": 550,
+        "name": {
+            "fr": "Bargantua",
+            "en": "Basculin"
+        },
+        "types": [3],
+        "evolutions": []
+    },
+    {
+        "id": 551,
+        "name": {
+            "fr": "Mascaïman",
+            "en": "Sandile"
+        },
+        "types": [9, 16],
+        "evolutions": [
+            {
+                "id": 552,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 552,
+        "name": {
+            "fr": "Escroco",
+            "en": "Krokorok"
+        },
+        "types": [9, 16],
+        "evolutions": [
+            {
+                "id": 553,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 553,
+        "name": {
+            "fr": "Crocorible",
+            "en": "Krookodile"
+        },
+        "types": [9, 16],
+        "evolutions": []
+    },
+    {
+        "id": 554,
+        "name": {
+            "fr": "Darumarond",
+            "en": "Darumaka"
+        },
+        "types": [2],
+        "evolutions": [
+            {
+                "id": 555,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 555,
+        "name": {
+            "fr": "Darumacho",
+            "en": "Darmanitan"
+        },
+        "types": [2],
+        "evolutions": []
+    },
+    {
+        "id": 556,
+        "name": {
+            "fr": "Maracachi",
+            "en": "Maractus"
+        },
+        "types": [4],
+        "evolutions": []
+    },
+    {
+        "id": 557,
+        "name": {
+            "fr": "Crabicoque",
+            "en": "Dwebble"
+        },
+        "types": [12, 13],
+        "evolutions": [
+            {
+                "id": 558,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 558,
+        "name": {
+            "fr": "Crabaraque",
+            "en": "Crustle"
+        },
+        "types": [12, 13],
+        "evolutions": []
+    },
+    {
+        "id": 559,
+        "name": {
+            "fr": "Baggiguane",
+            "en": "Scraggy"
+        },
+        "types": [16, 7],
+        "evolutions": [
+            {
+                "id": 560,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 560,
+        "name": {
+            "fr": "Baggaïd",
+            "en": "Scrafty"
+        },
+        "types": [16, 7],
+        "evolutions": []
+    },
+    {
+        "id": 561,
+        "name": {
+            "fr": "Cryptéro",
+            "en": "Sigilyph"
+        },
+        "types": [11, 10],
+        "evolutions": []
+    },
+    {
+        "id": 562,
+        "name": {
+            "fr": "Tutafeh",
+            "en": "Yamask"
+        },
+        "types": [14],
+        "evolutions": [
+            {
+                "id": 563,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 563,
+        "name": {
+            "fr": "Tutankafer",
+            "en": "Cofagrigus"
+        },
+        "types": [14],
+        "evolutions": []
+    },
+    {
+        "id": 564,
+        "name": {
+            "fr": "Carapagos",
+            "en": "Tirtouga"
+        },
+        "types": [3, 13],
+        "evolutions": [
+            {
+                "id": 565,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 565,
+        "name": {
+            "fr": "Mégapagos",
+            "en": "Carracosta"
+        },
+        "types": [3, 13],
+        "evolutions": []
+    },
+    {
+        "id": 566,
+        "name": {
+            "fr": "Arkéapti",
+            "en": "Archen"
+        },
+        "types": [13, 10],
+        "evolutions": [
+            {
+                "id": 567,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 567,
+        "name": {
+            "fr": "Aéroptéryx",
+            "en": "Archeops"
+        },
+        "types": [13, 10],
+        "evolutions": []
+    },
+    {
+        "id": 568,
+        "name": {
+            "fr": "Miamiasme",
+            "en": "Trubbish"
+        },
+        "types": [8],
+        "evolutions": [
+            {
+                "id": 569,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 569,
+        "name": {
+            "fr": "Miasmax",
+            "en": "Garbodor"
+        },
+        "types": [8],
+        "evolutions": []
+    },
+    {
+        "id": 570,
+        "name": {
+            "fr": "Zorua",
+            "en": "Zorua"
+        },
+        "types": [16],
+        "evolutions": [
+            {
+                "id": 571,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 571,
+        "name": {
+            "fr": "Zoroark",
+            "en": "Zoroark"
+        },
+        "types": [16],
+        "evolutions": []
+    },
+    {
+        "id": 572,
+        "name": {
+            "fr": "Chinchidou",
+            "en": "Minccino"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 573,
+                "conditions": {
+                    "candies": 50,
+                    "item": 7
+                }
+            }
+        ]
+    },
+    {
+        "id": 573,
+        "name": {
+            "fr": "Pashmilla",
+            "en": "Cinccino"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 574,
+        "name": {
+            "fr": "Scrutella",
+            "en": "Gothita"
+        },
+        "types": [11],
+        "evolutions": [
+            {
+                "id": 575,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 575,
+        "name": {
+            "fr": "Mesmérella",
+            "en": "Gothorita"
+        },
+        "types": [11],
+        "evolutions": [
+            {
+                "id": 576,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 576,
+        "name": {
+            "fr": "Sidérella",
+            "en": "Gothitelle"
+        },
+        "types": [11],
+        "evolutions": []
+    },
+    {
+        "id": 577,
+        "name": {
+            "fr": "Nucléos",
+            "en": "Solosis"
+        },
+        "types": [11],
+        "evolutions": [
+            {
+                "id": 578,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 578,
+        "name": {
+            "fr": "Méios",
+            "en": "Duosion"
+        },
+        "types": [11],
+        "evolutions": [
+            {
+                "id": 579,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 579,
+        "name": {
+            "fr": "Symbios",
+            "en": "Reuniclus"
+        },
+        "types": [11],
+        "evolutions": []
+    },
+    {
+        "id": 580,
+        "name": {
+            "fr": "Couaneton",
+            "en": "Ducklett"
+        },
+        "types": [3, 10],
+        "evolutions": [
+            {
+                "id": 581,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 581,
+        "name": {
+            "fr": "Lakmécygne",
+            "en": "Swanna"
+        },
+        "types": [3, 10],
+        "evolutions": []
+    },
+    {
+        "id": 582,
+        "name": {
+            "fr": "Sorbébé",
+            "en": "Vanillite"
+        },
+        "types": [6],
+        "evolutions": [
+            {
+                "id": 583,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 583,
+        "name": {
+            "fr": "Sorboul",
+            "en": "Vanillish"
+        },
+        "types": [6],
+        "evolutions": [
+            {
+                "id": 584,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 584,
+        "name": {
+            "fr": "Sorbouboul",
+            "en": "Vanilluxe"
+        },
+        "types": [6],
+        "evolutions": []
+    },
+    {
+        "id": 585,
+        "name": {
+            "fr": "Vivaldaim",
+            "en": "Deerling"
+        },
+        "types": [1, 4],
+        "evolutions": [
+            {
+                "id": 586,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 586,
+        "name": {
+            "fr": "Haydaim",
+            "en": "Sawsbuck"
+        },
+        "types": [1, 4],
+        "evolutions": []
+    },
+    {
+        "id": 587,
+        "name": {
+            "fr": "Emolga",
+            "en": "Emolga"
+        },
+        "types": [5, 10],
+        "evolutions": []
+    },
+    {
+        "id": 588,
+        "name": {
+            "fr": "Carabing",
+            "en": "Karrablast"
+        },
+        "types": [12],
+        "evolutions": [
+            {
+                "id": 589,
+                "conditions": {
+                    "candies": 200
+                }
+            }
+        ]
+    },
+    {
+        "id": 589,
+        "name": {
+            "fr": "Lançargot",
+            "en": "Escavalier"
+        },
+        "types": [12, 17],
+        "evolutions": []
+    },
+    {
+        "id": 590,
+        "name": {
+            "fr": "Trompignon",
+            "en": "Foongus"
+        },
+        "types": [4, 8],
+        "evolutions": [
+            {
+                "id": 591,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 591,
+        "name": {
+            "fr": "Gaulet",
+            "en": "Amoonguss"
+        },
+        "types": [4, 8],
+        "evolutions": []
+    },
+    {
+        "id": 592,
+        "name": {
+            "fr": "Viskuse",
+            "en": "Frillish"
+        },
+        "types": [3, 14],
+        "evolutions": [
+            {
+                "id": 593,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 593,
+        "name": {
+            "fr": "Moyade",
+            "en": "Jellicent"
+        },
+        "types": [3, 14],
+        "evolutions": []
+    },
+    {
+        "id": 594,
+        "name": {
+            "fr": "Mamanbo",
+            "en": "Alomomola"
+        },
+        "types": [3],
+        "evolutions": []
+    },
+    {
+        "id": 595,
+        "name": {
+            "fr": "Statitik",
+            "en": "Joltik"
+        },
+        "types": [12, 5],
+        "evolutions": [
+            {
+                "id": 596,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 596,
+        "name": {
+            "fr": "Mygavolt",
+            "en": "Galvantula"
+        },
+        "types": [12, 5],
+        "evolutions": []
+    },
+    {
+        "id": 597,
+        "name": {
+            "fr": "Grindur",
+            "en": "Ferroseed"
+        },
+        "types": [4, 17],
+        "evolutions": [
+            {
+                "id": 598,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 598,
+        "name": {
+            "fr": "Noacier",
+            "en": "Ferrothorn"
+        },
+        "types": [4, 17],
+        "evolutions": []
+    },
+    {
+        "id": 599,
+        "name": {
+            "fr": "Tic",
+            "en": "Klink"
+        },
+        "types": [17],
+        "evolutions": [
+            {
+                "id": 600,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 600,
+        "name": {
+            "fr": "Clic",
+            "en": "Klang"
+        },
+        "types": [17],
+        "evolutions": [
+            {
+                "id": 601,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 601,
+        "name": {
+            "fr": "Cliticlic",
+            "en": "Klinklang"
+        },
+        "types": [17],
+        "evolutions": []
+    },
+    {
+        "id": 602,
+        "name": {
+            "fr": "Anchwatt",
+            "en": "Tynamo"
+        },
+        "types": [5],
+        "evolutions": [
+            {
+                "id": 603,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 603,
+        "name": {
+            "fr": "Lampéroie",
+            "en": "Eelektrik"
+        },
+        "types": [5],
+        "evolutions": [
+            {
+                "id": 604,
+                "conditions": {
+                    "candies": 100,
+                    "item": 7
+                }
+            }
+        ]
+    },
+    {
+        "id": 604,
+        "name": {
+            "fr": "Ohmassacre",
+            "en": "Eelektross"
+        },
+        "types": [5],
+        "evolutions": []
+    },
+    {
+        "id": 605,
+        "name": {
+            "fr": "Lewsor",
+            "en": "Elgyem"
+        },
+        "types": [11],
+        "evolutions": [
+            {
+                "id": 606,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 606,
+        "name": {
+            "fr": "Neitram",
+            "en": "Beheeyem"
+        },
+        "types": [11],
+        "evolutions": []
+    },
+    {
+        "id": 607,
+        "name": {
+            "fr": "Funécire",
+            "en": "Litwick"
+        },
+        "types": [14, 2],
+        "evolutions": [
+            {
+                "id": 608,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 608,
+        "name": {
+            "fr": "Mélancolux",
+            "en": "Lampent"
+        },
+        "types": [14, 2],
+        "evolutions": [
+            {
+                "id": 609,
+                "conditions": {
+                    "candies": 100,
+                    "item": 7
+                }
+            }
+        ]
+    },
+    {
+        "id": 609,
+        "name": {
+            "fr": "Lugulabre",
+            "en": "Chandelure"
+        },
+        "types": [14, 2],
+        "evolutions": []
+    },
+    {
+        "id": 610,
+        "name": {
+            "fr": "Coupenotte",
+            "en": "Axew"
+        },
+        "types": [15],
+        "evolutions": [
+            {
+                "id": 611,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 611,
+        "name": {
+            "fr": "Incisache",
+            "en": "Fraxure"
+        },
+        "types": [15],
+        "evolutions": [
+            {
+                "id": 612,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 612,
+        "name": {
+            "fr": "Tranchodon",
+            "en": "Haxorus"
+        },
+        "types": [15],
+        "evolutions": []
+    },
+    {
+        "id": 613,
+        "name": {
+            "fr": "Polarhume",
+            "en": "Cubchoo"
+        },
+        "types": [6],
+        "evolutions": [
+            {
+                "id": 614,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 614,
+        "name": {
+            "fr": "Polagriffe",
+            "en": "Beartic"
+        },
+        "types": [6],
+        "evolutions": []
+    },
+    {
+        "id": 615,
+        "name": {
+            "fr": "Hexagel",
+            "en": "Cryogonal"
+        },
+        "types": [6],
+        "evolutions": []
+    },
+    {
+        "id": 616,
+        "name": {
+            "fr": "Escargaume",
+            "en": "Shelmet"
+        },
+        "types": [12],
+        "evolutions": [
+            {
+                "id": 617,
+                "conditions": {
+                    "candies": 200
+                }
+            }
+        ]
+    },
+    {
+        "id": 617,
+        "name": {
+            "fr": "Limaspeed",
+            "en": "Accelgor"
+        },
+        "types": [12],
+        "evolutions": []
+    },
+    {
+        "id": 618,
+        "name": {
+            "fr": "Limonde",
+            "en": "Stunfisk"
+        },
+        "types": [9, 5],
+        "evolutions": []
+    },
+    {
+        "id": 619,
+        "name": {
+            "fr": "Kungfouine",
+            "en": "Mienfoo"
+        },
+        "types": [7],
+        "evolutions": [
+            {
+                "id": 620,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 620,
+        "name": {
+            "fr": "Shaofouine",
+            "en": "Mienshao"
+        },
+        "types": [7],
+        "evolutions": []
+    },
+    {
+        "id": 621,
+        "name": {
+            "fr": "Drakkarmin",
+            "en": "Druddigon"
+        },
+        "types": [15],
+        "evolutions": []
+    },
+    {
+        "id": 622,
+        "name": {
+            "fr": "Gringolem",
+            "en": "Golett"
+        },
+        "types": [9, 14],
+        "evolutions": [
+            {
+                "id": 623,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 623,
+        "name": {
+            "fr": "Golemastoc",
+            "en": "Golurk"
+        },
+        "types": [9, 14],
+        "evolutions": []
+    },
+    {
+        "id": 624,
+        "name": {
+            "fr": "Scalpion",
+            "en": "Pawniard"
+        },
+        "types": [16, 17],
+        "evolutions": [
+            {
+                "id": 625,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 625,
+        "name": {
+            "fr": "Scalproie",
+            "en": "Bisharp"
+        },
+        "types": [16, 17],
+        "evolutions": []
+    },
+    {
+        "id": 626,
+        "name": {
+            "fr": "Frison",
+            "en": "Bouffalant"
+        },
+        "types": [1],
+        "evolutions": []
+    },
+    {
+        "id": 627,
+        "name": {
+            "fr": "Furaiglon",
+            "en": "Rufflet"
+        },
+        "types": [1, 10],
+        "evolutions": [
+            {
+                "id": 628,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 628,
+        "name": {
+            "fr": "Gueriaigle",
+            "en": "Braviary"
+        },
+        "types": [1, 10],
+        "evolutions": []
+    },
+    {
+        "id": 629,
+        "name": {
+            "fr": "Vostourno",
+            "en": "Vullaby"
+        },
+        "types": [16, 10],
+        "evolutions": [
+            {
+                "id": 630,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 630,
+        "name": {
+            "fr": "Vaututrice",
+            "en": "Mandibuzz"
+        },
+        "types": [16, 10],
+        "evolutions": []
+    },
+    {
+        "id": 631,
+        "name": {
+            "fr": "Aflamanoir",
+            "en": "Heatmor"
+        },
+        "types": [2],
+        "evolutions": []
+    },
+    {
+        "id": 632,
+        "name": {
+            "fr": "Fermite",
+            "en": "Durant"
+        },
+        "types": [12, 17],
+        "evolutions": []
+    },
+    {
+        "id": 633,
+        "name": {
+            "fr": "Solochi",
+            "en": "Deino"
+        },
+        "types": [16, 15],
+        "evolutions": [
+            {
+                "id": 634,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 634,
+        "name": {
+            "fr": "Diamat",
+            "en": "Zweilous"
+        },
+        "types": [16, 15],
+        "evolutions": [
+            {
+                "id": 635,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 635,
+        "name": {
+            "fr": "Trioxhydre",
+            "en": "Hydreigon"
+        },
+        "types": [16, 15],
+        "evolutions": []
+    },
+    {
+        "id": 636,
+        "name": {
+            "fr": "Pyronille",
+            "en": "Larvesta"
+        },
+        "types": [12, 2],
+        "evolutions": [
+            {
+                "id": 637,
+                "conditions": {
+                    "candies": 400
+                }
+            }
+        ]
+    },
+    {
+        "id": 637,
+        "name": {
+            "fr": "Pyrax",
+            "en": "Volcarona"
+        },
+        "types": [12, 2],
+        "evolutions": []
+    },
+    {
+        "id": 638,
+        "name": {
+            "fr": "Cobaltium",
+            "en": "Cobalion"
+        },
+        "types": [17, 7],
+        "evolutions": []
+    },
+    {
+        "id": 639,
+        "name": {
+            "fr": "Terrakium",
+            "en": "Terrakion"
+        },
+        "types": [13, 7],
+        "evolutions": []
+    },
+    {
+        "id": 640,
+        "name": {
+            "fr": "Viridium",
+            "en": "Virizion"
+        },
+        "types": [4, 7],
+        "evolutions": []
+    },
+    {
+        "id": 641,
+        "name": {
+            "fr": "Boréas",
+            "en": "Tornadus"
+        },
+        "types": [10],
+        "evolutions": []
+    },
+    {
+        "id": 642,
+        "name": {
+            "fr": "Fulguris",
+            "en": "Thundurus"
+        },
+        "types": [5, 10],
+        "evolutions": []
+    },
+    {
+        "id": 643,
+        "name": {
+            "fr": "Reshiram",
+            "en": "Reshiram"
+        },
+        "types": [15, 2],
+        "evolutions": []
+    },
+    {
+        "id": 644,
+        "name": {
+            "fr": "Zekrom",
+            "en": "Zekrom"
+        },
+        "types": [15, 5],
+        "evolutions": []
+    },
+    {
+        "id": 645,
+        "name": {
+            "fr": "Démétéros",
+            "en": "Landorus"
+        },
+        "types": [9, 10],
+        "evolutions": []
+    },
+    {
+        "id": 646,
+        "name": {
+            "fr": "Kyurem",
+            "en": "Kyurem"
+        },
+        "types": [15, 6],
+        "evolutions": []
+    },
+    {
+        "id": 647,
+        "name": {
+            "fr": "Keldeo",
+            "en": "Keldeo"
+        },
+        "types": [3, 7],
+        "evolutions": []
+    },
+    {
+        "id": 648,
+        "name": {
+            "fr": "Meloetta",
+            "en": "Meloetta"
+        },
+        "types": [1, 11],
+        "evolutions": []
+    },
+    {
+        "id": 649,
+        "name": {
+            "fr": "Genesect",
+            "en": "Genesect"
+        },
+        "types": [12, 17],
+        "evolutions": []
+    },
+    {
+        "id": 650,
+        "name": {
+            "fr": "Marisson",
+            "en": "Chespin"
+        },
+        "types": [4],
+        "evolutions": [
+            {
+                "id": 651,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 651,
+        "name": {
+            "fr": "Boguérisse",
+            "en": "Quilladin"
+        },
+        "types": [4],
+        "evolutions": [
+            {
+                "id": 652,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 652,
+        "name": {
+            "fr": "Blindépique",
+            "en": "Chesnaught"
+        },
+        "types": [4, 7],
+        "evolutions": []
+    },
+    {
+        "id": 653,
+        "name": {
+            "fr": "Feunnec",
+            "en": "Fennekin"
+        },
+        "types": [2],
+        "evolutions": [
+            {
+                "id": 654,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 654,
+        "name": {
+            "fr": "Roussil",
+            "en": "Braixen"
+        },
+        "types": [2],
+        "evolutions": [
+            {
+                "id": 655,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 655,
+        "name": {
+            "fr": "Goupelin",
+            "en": "Delphox"
+        },
+        "types": [2, 11],
+        "evolutions": []
+    },
+    {
+        "id": 656,
+        "name": {
+            "fr": "Grenousse",
+            "en": "Froakie"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 657,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 657,
+        "name": {
+            "fr": "Croâporal",
+            "en": "Frogadier"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 658,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 658,
+        "name": {
+            "fr": "Amphinobi",
+            "en": "Greninja"
+        },
+        "types": [3, 16],
+        "evolutions": []
+    },
+    {
+        "id": 659,
+        "name": {
+            "fr": "Sapereau",
+            "en": "Bunnelby"
+        },
+        "types": [1],
+        "evolutions": [
+            {
+                "id": 660,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 660,
+        "name": {
+            "fr": "Excavarenne",
+            "en": "Diggersby"
+        },
+        "types": [1, 9],
+        "evolutions": []
+    },
+    {
+        "id": 661,
+        "name": {
+            "fr": "Passerouge",
+            "en": "Fletchling"
+        },
+        "types": [1, 10],
+        "evolutions": [
+            {
+                "id": 662,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 662,
+        "name": {
+            "fr": "Braisillon",
+            "en": "Fletchinder"
+        },
+        "types": [2, 10],
+        "evolutions": [
+            {
+                "id": 663,
+                "conditions": {
+                    "candies": 100
+                }
+            }
+        ]
+    },
+    {
+        "id": 663,
+        "name": {
+            "fr": "Flambusard",
+            "en": "Talonflame"
+        },
+        "types": [2, 10],
+        "evolutions": []
+    },
+    {
+        "id": 664,
+        "name": {
+            "fr": "Lépidonille",
+            "en": "Scatterbug"
+        },
+        "types": [12],
+        "evolutions": [
+            {
+                "id": 665,
+                "conditions": {
+                    "candies": 12
+                }
+            }
+        ]
+    },
+    {
+        "id": 665,
+        "name": {
+            "fr": "Pérégrain",
+            "en": "Spewpa"
+        },
+        "types": [12],
+        "evolutions": []
+    },
+    {
+        "id": 667,
+        "name": {
+            "fr": "Hélionceau",
+            "en": "Litleo"
+        },
+        "types": [2, 1],
+        "evolutions": [
+            {
+                "id": 668,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 668,
+        "name": {
+            "fr": "Némélios",
+            "en": "Pyroar"
+        },
+        "types": [2, 1],
+        "evolutions": []
+    },
+    {
+        "id": 672,
+        "name": {
+            "fr": "Cabriolaine",
+            "en": "Skiddo"
+        },
+        "types": [4],
+        "evolutions": [
+            {
+                "id": 673,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 673,
+        "name": {
+            "fr": "Chevroum",
+            "en": "Gogoat"
+        },
+        "types": [4],
+        "evolutions": []
+    },
+    {
+        "id": 674,
+        "name": {
+            "fr": "Pandespiègle",
+            "en": "Pancham"
+        },
+        "types": [7],
+        "evolutions": [
+            {
+                "id": 675,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 675,
+        "name": {
+            "fr": "Pandarbare",
+            "en": "Pangoro"
+        },
+        "types": [7, 16],
+        "evolutions": []
+    },
+    {
+        "id": 677,
+        "name": {
+            "fr": "Psystigri",
+            "en": "Espurr"
+        },
+        "types": [11],
+        "evolutions": [
+            {
+                "id": 678,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 678,
+        "name": {
+            "fr": "Mistigrix",
+            "en": "Meowstic"
+        },
+        "types": [11],
+        "evolutions": []
+    },
+    {
+        "id": 679,
+        "name": {
+            "fr": "Monorpale",
+            "en": "Honedge"
+        },
+        "types": [17, 14],
+        "evolutions": [
+            {
+                "id": 680,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 680,
+        "name": {
+            "fr": "Dimoclès",
+            "en": "Doublade"
+        },
+        "types": [17, 14],
+        "evolutions": []
+    },
+    {
+        "id": 682,
+        "name": {
+            "fr": "Fluvetin",
+            "en": "Spritzee"
+        },
+        "types": [18],
+        "evolutions": [
+            {
+                "id": 683,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 683,
+        "name": {
+            "fr": "Cocotine",
+            "en": "Aromatisse"
+        },
+        "types": [18],
+        "evolutions": []
+    },
+    {
+        "id": 684,
+        "name": {
+            "fr": "Sucroquin",
+            "en": "Swirlix"
+        },
+        "types": [18],
+        "evolutions": [
+            {
+                "id": 685,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 685,
+        "name": {
+            "fr": "Cupcanaille",
+            "en": "Slurpuff"
+        },
+        "types": [18],
+        "evolutions": []
+    },
+    {
+        "id": 686,
+        "name": {
+            "fr": "Sepiatop",
+            "en": "Inkay"
+        },
+        "types": [16, 11],
+        "evolutions": [
+            {
+                "id": 687,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 687,
+        "name": {
+            "fr": "Sepiatroce",
+            "en": "Malamar"
+        },
+        "types": [16, 11],
+        "evolutions": []
+    },
+    {
+        "id": 688,
+        "name": {
+            "fr": "Opermine",
+            "en": "Binacle"
+        },
+        "types": [13, 3],
+        "evolutions": [
+            {
+                "id": 689,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 689,
+        "name": {
+            "fr": "Golgopathe",
+            "en": "Barbaracle"
+        },
+        "types": [13, 3],
+        "evolutions": []
+    },
+    {
+        "id": 690,
+        "name": {
+            "fr": "Venalgue",
+            "en": "Skrelp"
+        },
+        "types": [8, 3],
+        "evolutions": [
+            {
+                "id": 691,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 691,
+        "name": {
+            "fr": "Kravarech",
+            "en": "Dragalge"
+        },
+        "types": [8, 15],
+        "evolutions": []
+    },
+    {
+        "id": 692,
+        "name": {
+            "fr": "Flingouste",
+            "en": "Clauncher"
+        },
+        "types": [3],
+        "evolutions": [
+            {
+                "id": 693,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 693,
+        "name": {
+            "fr": "Gamblast",
+            "en": "Clawitzer"
+        },
+        "types": [3],
+        "evolutions": []
+    },
+    {
+        "id": 694,
+        "name": {
+            "fr": "Galvaran",
+            "en": "Helioptile"
+        },
+        "types": [5, 1],
+        "evolutions": [
+            {
+                "id": 695,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 695,
+        "name": {
+            "fr": "Iguolta",
+            "en": "Heliolisk"
+        },
+        "types": [5, 1],
+        "evolutions": []
+    },
+    {
+        "id": 696,
+        "name": {
+            "fr": "Ptyranidur",
+            "en": "Tyrunt"
+        },
+        "types": [13, 15],
+        "evolutions": [
+            {
+                "id": 697,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 697,
+        "name": {
+            "fr": "Rexillius",
+            "en": "Tyrantrum"
+        },
+        "types": [13, 15],
+        "evolutions": []
+    },
+    {
+        "id": 698,
+        "name": {
+            "fr": "Amagara",
+            "en": "Amaura"
+        },
+        "types": [13, 6],
+        "evolutions": [
+            {
+                "id": 699,
+                "conditions": {
+                    "candies": 50
+                }
+            }
+        ]
+    },
+    {
+        "id": 699,
+        "name": {
+            "fr": "Dragmara",
+            "en": "Aurorus"
+        },
+        "types": [13, 6],
+        "evolutions": []
+    },
+    {
+        "id": 700,
+        "name": {
+            "fr": "Nymphali",
+            "en": "Sylveon"
+        },
+        "types": [18],
+        "evolutions": []
+    },
+    {
+        "id": 701,
+        "name": {
+            "fr": "Brutalibré",
+            "en": "Hawlucha"
+        },
+        "types": [7, 10],
+        "evolutions": []
+    },
+    {
+        "id": 702,
+        "name": {
+            "fr": "Dedenne",
+            "en": "Dedenne"
+        },
+        "types": [5, 18],
+        "evolutions": []
+    },
+    {
+        "id": 704,
+        "name": {
+            "fr": "Mucuscule",
+            "en": "Goomy"
+        },
+        "types": [15],
+        "evolutions": [
+            {
+                "id": 705,
+                "conditions": {
+                    "candies": 25
+                }
+            }
+        ]
+    },
+    {
+        "id": 705,
+        "name": {
+            "fr": "Colimucus",
+            "en": "Sliggoo"
+        },
+        "types": [15],
+        "evolutions": [
+            {
+                "id": 706,
+                "conditions": {
+                    "candies": 100,
+                    "lure": 4
+                }
+            }
+        ]
+    },
+    {
+        "id": 706,
+        "name": {
+            "fr": "Muplodocus",
+            "en": "Goodra"
+        },
+        "types": [15],
+        "evolutions": []
+    },
+    {
+        "id": 707,
+        "name": {
+            "fr": "Trousselin",
+            "en": "Klefki"
+        },
+        "types": [17, 18],
+        "evolutions": []
+    },
+    {
+        "id": 714,
+        "name": {
+            "fr": "Sonistrelle",
+            "en": "Noibat"
+        },
+        "types": [10, 15],
+        "evolutions": [
+            {
+                "id": 715,
+                "conditions": {
+                    "candies": 400
+                }
+            }
+        ]
+    },
+    {
+        "id": 715,
+        "name": {
+            "fr": "Bruyverne",
+            "en": "Noivern"
+        },
+        "types": [10, 15],
+        "evolutions": [
+            {
+                "id": 716,
+                "conditions": {
+                    "candies": 400
+                }
+            }
+        ]
+    },
+    {
+        "id": 716,
+        "name": {
+            "fr": "Xerneas",
+            "en": "Xerneas"
+        },
+        "types": [18],
+        "evolutions": []
+    },
+    {
+        "id": 717,
+        "name": {
+            "fr": "Yveltal",
+            "en": "Yveltal"
+        },
+        "types": [16, 10],
+        "evolutions": []
+    },
+    {
+        "id": 718,
+        "name": {
+            "fr": "Zygarde",
+            "en": "Zygarde"
+        },
+        "types": [15, 9],
+        "evolutions": []
+    }
+]

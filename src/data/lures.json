@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "name": {
+            "en": "Glacial Lure",
+            "fr": "Leurre Glacial"
+        }
+    },
+    {
+        "id": 2,
+        "name": {
+            "en": "Magnetic Lure",
+            "fr": "Leurre Magnétique"
+        }
+    },
+    {
+        "id": 3,
+        "name": {
+            "en": "Mossy Lure",
+            "fr": "Leurre Moussu"
+        }
+    },
+    {
+        "id": 4,
+        "name": {
+            "en": "Rainy Lure",
+            "fr": "Leurre Pluvieux"
+        }
+    }
+]
