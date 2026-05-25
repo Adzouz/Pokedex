@@ -80,7 +80,7 @@ interface IHeaderContainerProps {
     stickySearch: boolean;
 }
 
-export const HeaderContainer = styled.div`
+export const HeaderContainer = styled.div<IHeaderContainerProps>`
     position: fixed;
     top: 0;
     left: 0;
@@ -90,7 +90,7 @@ export const HeaderContainer = styled.div`
     transition: all .2s ease-in-out;
     z-index: 1;
 
-    ${(props: IHeaderContainerProps) => props.stickySearch && `
+    ${(props) => props.stickySearch && `
         &::after {
             content: "";
             position: fixed;

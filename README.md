@@ -1,46 +1,54 @@
-# Getting Started with Create React App
+# Pokedex GO
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A Pokemon Go reference app — browse all Pokemon, search by name/type/number, and view full evolution chains with conditions (candies, items, lures, walking distance).
 
-## Available Scripts
+## Stack
 
-In the project directory, you can run:
+- **React 18** with TypeScript 5
+- **Vite 5** (build tool)
+- **styled-components 6** (CSS-in-JS)
+- All Pokemon data is local JSON (`src/data/`) — no external API calls
 
-### `npm start`
+## Project structure
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+```
+src/
+├── assets/
+│   ├── icons/         # UI icons (close, arrows, candy)
+│   ├── items/         # Evolution item images (by item ID)
+│   ├── lures/         # Evolution lure images (by lure ID)
+│   ├── pokemon/       # Pokemon sprites (001.png → 718.png)
+│   └── types/         # Type badge images (1.png → 18.png)
+├── components/
+│   ├── Alert/         # Toast notification for no-evolution Pokemon
+│   ├── Content/       # Root layout: search bar + Pokemon grid
+│   ├── EvolutionItem/ # Single evolution step with conditions
+│   ├── ModalDetails/  # Full-screen evolution chain overlay
+│   ├── PokemonCard/   # Grid card (click to open modal)
+│   └── PokemonDetails/# Pokemon sprite, name (EN/FR), types
+├── data/
+│   ├── pokemon.json   # All Pokemon with evolutions & conditions
+│   ├── types.json     # Type IDs with names (EN/FR) and strengths
+│   ├── items.json     # Item IDs and names
+│   └── lures.json     # Lure IDs and names
+├── types/index.ts     # Shared TypeScript interfaces
+└── utils/             # filterSearch, getAllEvolutions, getTypeName, etc.
+```
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## Data model
 
-### `npm test`
+Pokemon have **nested evolutions**: each evolution entry carries the target Pokemon ID plus `conditions` (candies count, item ID, lure ID, or walk distance in km). `getAllEvolutions` recursively resolves the full chain from the flat JSON list.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Pokemon names, type names, item names, and lure names are bilingual (`en` / `fr`). The search bar matches against both languages plus the Pokemon number.
 
-### `npm run build`
+## Scripts
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```bash
+npm start      # dev server (http://localhost:5173)
+npm run build  # production build → dist/
+npm run preview # preview production build locally
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Assets
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+Pokemon sprites and type badges are loaded via Vite's `import.meta.glob` at build time — all assets are bundled and hashed. No CDN dependency.

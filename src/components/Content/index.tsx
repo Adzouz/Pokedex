@@ -12,7 +12,7 @@ import Alert from '../Alert';
 const Content = () => {
     const pokemonList: IPokemon[] = pokemonListJSON;
     const [search, setSearch] = useState("");
-    const [selectedPokemon, setSelectedPokemon]: any = useState(null);
+    const [selectedPokemon, setSelectedPokemon] = useState<IPokemon | null>(null);
     const [alertMessage, setAlertMessage] = useState("");
     const [stickySearch, setStickySearch] = useState(false);
 
@@ -42,7 +42,7 @@ const Content = () => {
         }
     }, [handleScroll]);
 
-    const filteredList: JSX.Element[] = pokemonList
+    const filteredList = pokemonList
         .filter((pokemon: IPokemon) => filterSearch(search, pokemon))
         .map((pokemon: IPokemon) => (
             <PokemonCard

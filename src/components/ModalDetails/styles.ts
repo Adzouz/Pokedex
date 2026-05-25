@@ -4,7 +4,7 @@ interface IPokemonDetailsContainerProps {
     visible: boolean;
 }
 
-export const PokemonDetailsContainer = styled.div`
+export const PokemonDetailsContainer = styled.div<IPokemonDetailsContainerProps>`
     display: flex;
     justify-content: center;
     align-items: center;
@@ -14,9 +14,9 @@ export const PokemonDetailsContainer = styled.div`
     right: 0px;
     bottom: 0px;
     padding: 20px;
-    opacity: ${(props: IPokemonDetailsContainerProps) => props.visible ? '1' : '0'};
-    visibility: ${(props: IPokemonDetailsContainerProps) => props.visible ? 'visible' : 'hidden'};
-    transform: ${(props: IPokemonDetailsContainerProps) => props.visible ? 'scale(1)' : 'scale(0.9)'};
+    opacity: ${(props) => props.visible ? '1' : '0'};
+    visibility: ${(props) => props.visible ? 'visible' : 'hidden'};
+    transform: ${(props) => props.visible ? 'scale(1)' : 'scale(0.9)'};
     transition: .2s all ease-in-out;
     z-index: 2;
     background-color: #303952;

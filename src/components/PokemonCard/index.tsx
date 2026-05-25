@@ -5,7 +5,7 @@ import { PokemonCardContainer, PokemonCardContent } from './styles';
 
 interface IPokemonCardProps {
     pokemon: IPokemon;
-    selectPokemon: Function;
+    selectPokemon: (pokemon: IPokemon) => void;
 }
 
 const PokemonCard = ({ pokemon, selectPokemon }: IPokemonCardProps) => {

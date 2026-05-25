@@ -11,7 +11,7 @@ import EvolutionItem from '../EvolutionItem';
 
 interface IModalDetailsProps {
     pokemon: IPokemon | null;
-    closePokemonDetails: Function;
+    closePokemonDetails: (pokemon: IPokemon | null) => void;
 }
 
 const getEvolutionsInfo = (nestedEvolutions: IEvolutionDetailed[], level: number) => {

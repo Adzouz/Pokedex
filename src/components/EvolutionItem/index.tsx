@@ -13,6 +13,10 @@ import {
     ConditionItem
 } from './styles';
 import arrowsIcon from '../../assets/icons/arrows.svg';
+import candyImage from '../../assets/icons/candy.png';
+
+const itemImages = import.meta.glob<{ default: string }>('../../assets/items/*.png', { eager: true });
+const lureImages = import.meta.glob<{ default: string }>('../../assets/lures/*.png', { eager: true });
 
 interface IEvolutionItemProps {
     evolutionDetailed: IEvolutionDetailed;
@@ -20,21 +24,20 @@ interface IEvolutionItemProps {
 }
 
 const EvolutionItem = ({ evolutionDetailed, level }: IEvolutionItemProps) => {
-    const candyImage = require(`../../assets/icons/candy.png`);
     return (
         <EvolutionItemContainer key={`evolution-${evolutionDetailed.id}`}>
             <Level>{level}</Level>
             <ConditionsEvolution>
                 <ArrowsEvolution src={arrowsIcon} alt="" />
                 {evolutionDetailed.conditions.candies && <Candies>
-                    <img src={candyImage.default} alt="Candies" />
+                    <img src={candyImage} alt="Candies" />
                     x{evolutionDetailed.conditions.candies}
                 </Candies>}
                 {evolutionDetailed.conditions.item && <ConditionItem>
-                    +<img src={require(`../../assets/items/${evolutionDetailed.conditions.item}.png`).default} alt={getItemName(evolutionDetailed.conditions.item)} />
+                    +<img src={itemImages[`../../assets/items/${evolutionDetailed.conditions.item}.png`]?.default} alt={getItemName(evolutionDetailed.conditions.item)} />
                 </ConditionItem>}
                 {evolutionDetailed.conditions.lure && <ConditionItem>
-                    +<img src={require(`../../assets/lures/${evolutionDetailed.conditions.lure}.png`).default} alt={getLureName(evolutionDetailed.conditions.lure)} />
+                    +<img src={lureImages[`../../assets/lures/${evolutionDetailed.conditions.lure}.png`]?.default} alt={getLureName(evolutionDetailed.conditions.lure)} />
                 </ConditionItem>}
                 {evolutionDetailed.conditions.walk && <ConditionItem>
                     +&nbsp;<strong>{evolutionDetailed.conditions.walk}km</strong>
